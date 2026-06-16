@@ -1,7 +1,7 @@
 # StructFrame
 *Typed and leveled tabular perturbations + layered evaluation* 
 
-This repository contains code and data for "A study in structures: Structural perturbations towards systematic LLM robustness evaluation in table question-answering"
+This repository contains code and data for "A Study in Structures: Evaluating Large Language Models Against the Perturbed Tabular Web"
 
 
 ### Directory Structure
