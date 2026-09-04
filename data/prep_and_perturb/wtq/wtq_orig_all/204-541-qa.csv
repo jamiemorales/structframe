@@ -1,0 +1,12 @@
+id,question,answer
+nt-2891,what is the tallest building in kanpur?,Ratan Planet
+nt-4405,which two buildings have the same number of floors as bsnl tower and som business square?,Akashganga Heights
+nt-5676,"how many of the seven tallest buildings in kanpur, india have more than 14 floors?",4
+nt-6449,"of the buildings, which is only 48 meters tall?",Krishna Tower
+nt-6554,which building has more floors than the landmark hotel?,Ratan Planet
+nt-7887,how many floors does the bsnl tower have?,15
+nt-8205,"how many buildings in kanpur, india are at least 15 stories tall?",4
+nt-9952,"how many of the 7 tallest buildings in kanpur, india were built before 2010?",5
+nt-10703,which buildings have the same number of floors as at least two others?,"['BSNL Tower', 'Som Business Square (EL Mart)', 'Akashganga Heights']"
+nt-12342,which building had the least number of floors?,Krishna Tower
+nt-14101,what tower has at most 10 floors?,Krishna Tower

@@ -1,0 +1,10 @@
+id,question,answer
+nt-149,which locomotive was built after 1915?,No.774
+nt-6255,"based on the table, which locomotive was built first?",George Henry
+nt-6821,what are the names of the locomotives produced after 1900?,"['No.774', 'Dundee Gasworks No.2']"
+nt-7792,what is the number of locomotives built in the 1800s?,5
+nt-9201,how many total locomotives are at the museum?,7
+nt-9281,how many locomotives are on display at the narrow gauge railway museum?,7
+nt-10580,"of the locomotives at the museum, what is the name of the first one produced?",George Henry
+nt-11112,what is the next name after no.774?,Dot
+nt-11406,list each date represented by locomotives at the museum.,"['1919', '1887', '1891', '1895', '1877', '1897', '1907']"

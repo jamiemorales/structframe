@@ -1,0 +1,12 @@
+id,question,answer
+nt-1412,"which interface appears first, sata 6 gbit/s or pcie?",SATA 6 Gbit/s
+nt-3538,"which is the only device to have the ""flash memory array"" note?",Violin Memory Violin 3200
+nt-4284,which device has the least iops,Simple SLC SSD
+nt-4661,whivh is above g.skill and which one is below,"['Intel X25-E (SLC)', 'OCZ Vertex 3']"
+nt-5504,which type is consecutive in this chart,SSD
+nt-5829,how many devices have no notes?,14
+nt-8948,name the device above intel x25-e,Intel X25-M G2 (MLC)
+nt-9794,how many iops can the ocz vertex 3 handle at most?,"Up to 60,000 IOPS"
+nt-11506,"if violet owned a texas memory systems ramsan 630, what kind of interface would it have?",FC / InfiniBand
+nt-11508,"what hard drive has up to 1,200,000 iops but is not a ssd?",NetApp FAS6240 cluster
+nt-11942,does the simple slc ssd have the same interface as the g.skill?,Yes

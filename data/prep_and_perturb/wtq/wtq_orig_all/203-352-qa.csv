@@ -1,0 +1,12 @@
+id,question,answer
+nt-1486,on average how many of the swara have a short name that begin with d or g?,6
+nt-2286,find the 9th position swara. what is its short name?,Dha
+nt-2461,list each pair of swaras that share the same position.,"['Chatushruti Rishabha', 'Shuddha Gandhara', 'Shatshruti Rishabha', 'Sadharana Gandhara', 'Chatushruti Dhaivata', 'Shuddha Nishada', 'Shatshruti Dhaivata', 'Kaisiki Nishada']"
+nt-3019,"other than m1 how many notations have ""1"" in them?",4
+nt-3128,what is the total number of positions listed?,16
+nt-3384,which swara holds the last position?,Kakali Nishada
+nt-5096,what swara is above shatshruti dhaivata?,Shuddha Nishada
+nt-5425,what is the name of the swara that comes after panchama?,Shuddha Dhaivata
+nt-8980,which swara follows immediately after antara gandhara?,Shuddha Madhyama
+nt-12243,what is the name of the swara that holds the first position?,Shadja
+nt-12800,how many swaras do not have dhaivata in their name?,13

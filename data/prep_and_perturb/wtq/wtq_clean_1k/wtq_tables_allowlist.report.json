@@ -1,0 +1,210 @@
+{
+  "tables_total": 1593,
+  "tables_clean": 1512,
+  "tables_bad": 81,
+  "pct_bad": 0.05084745762711865,
+  "bad_examples": [
+    {
+      "table_id": "200-15",
+      "header_len": 4,
+      "offending_row_lens_sample": [
+        5
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "200-17",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        7,
+        7
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "201-5",
+      "header_len": 13,
+      "offending_row_lens_sample": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "202-115",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        7
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "202-127",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        8
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "202-158",
+      "header_len": 7,
+      "offending_row_lens_sample": [
+        8,
+        9
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "202-173",
+      "header_len": 5,
+      "offending_row_lens_sample": [
+        6,
+        6,
+        6
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "202-24",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        7
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-11",
+      "header_len": 8,
+      "offending_row_lens_sample": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        9,
+        1,
+        1
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-123",
+      "header_len": 5,
+      "offending_row_lens_sample": [
+        4,
+        4,
+        4,
+        7,
+        4,
+        6,
+        6,
+        4
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-147",
+      "header_len": 7,
+      "offending_row_lens_sample": [
+        8
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-168",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        7
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-182",
+      "header_len": 7,
+      "offending_row_lens_sample": [
+        10,
+        8,
+        8,
+        9,
+        8,
+        8,
+        8,
+        8
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-19",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-190",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-22",
+      "header_len": 5,
+      "offending_row_lens_sample": [
+        6,
+        7
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-224",
+      "header_len": 5,
+      "offending_row_lens_sample": [
+        6,
+        6,
+        8
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-252",
+      "header_len": 8,
+      "offending_row_lens_sample": [
+        9,
+        9
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-279",
+      "header_len": 11,
+      "offending_row_lens_sample": [
+        12
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    },
+    {
+      "table_id": "203-293",
+      "header_len": 6,
+      "offending_row_lens_sample": [
+        8,
+        7,
+        11,
+        7,
+        7
+      ],
+      "reason": "ragged_rows_or_invalid_header"
+    }
+  ]
+}

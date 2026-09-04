@@ -1,0 +1,8 @@
+id,question,answer
+nt-428,how many stations have a distance below 15km?,7
+nt-690,which has a distance less than 3.0 kilometers?,Bizen-Mikado
+nt-2333,name only the stations that have connections to other lines.,"['Okayama', 'Sōja']"
+nt-6272,"how many station are located in kita-ku, okayama?",7
+nt-6541,how many consecutive stops must you travel through is you board the kibi line at bizen-mikado at depart at kibitsu?,2
+nt-13155,which has a distance of more than 1 kilometer but less than 2 kilometers?,Bizen-Mikado
+nt-14059,"which has the most distance, hattori or kibitsu?",Hattori

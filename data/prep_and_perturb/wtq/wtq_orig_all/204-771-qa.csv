@@ -1,0 +1,14 @@
+id,question,answer
+nt-702,how many countries in this competition had more than two silver medals?,2
+nt-1871,what is the total numbers of medals won by ecuador?,3
+nt-2594,which nations won only 1 gold medal?,"['Peru', 'Ecuador']"
+nt-3447,what country has the largest number of silver medals?,Venezuela
+nt-3947,what was the only country to win three silver medals in this competition?,Peru
+nt-6303,what is the number of silver medals won by peru and ecuador combined?,4
+nt-7230,name a country that only had one of each kind of medal.,Ecuador
+nt-9131,which nations won at least 6 medals?,"['Venezuela', 'Bolivia', 'Chile', 'Peru']"
+nt-9786,which nation won the same number of bronze medals as peru?,Venezuela
+nt-9963,which nation/nations won more medals than chile?,"['Peru', 'Venezuela']"
+nt-13037,calculate the difference in the number of gold medals won between venezuela and colombia.,7
+nt-13918,how many medals did venezuela win in this competition?,14
+nt-14084,name the nations that won at least 2 gold medals.,"['Venezuela', 'Bolivia', 'Chile']"

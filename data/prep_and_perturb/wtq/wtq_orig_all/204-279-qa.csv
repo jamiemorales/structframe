@@ -1,0 +1,13 @@
+id,question,answer
+nt-440,"how many zip codes start with ""80"" or ""81""?",40
+nt-1112,how many places are listed previous to dixon?,35
+nt-2972,what are the number of times weld county is listed on this chart?,5
+nt-4306,"what has zip code 80110, downtown or dos?",Downtown
+nt-4883,how many consecutive places start with the letters du?,13
+nt-6419,what is the name of the place listed before deer park?,Deermont
+nt-7748,what is the name of the place listed last on this chart?,Dyke
+nt-8537,are there above or below 30 places?,above
+nt-9269,"other than dixon, name a city in larimer county.",Drake
+nt-9276,which places are above/below delhi,"['Delcarbon', 'Dell']"
+nt-12950,how many low zip codes are there in total?,40
+nt-13065,what is the name of the place listed after dallas?,Darlow

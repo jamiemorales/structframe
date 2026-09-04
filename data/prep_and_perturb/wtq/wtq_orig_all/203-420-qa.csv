@@ -1,0 +1,13 @@
+id,question,answer
+nt-351,"compared to the oval, holm park holds more or less attendees at capacity?",less
+nt-4654,what is the maximum number of people that can attend an event at windsor park?,"24,734"
+nt-6874,what is the total number of people holm park can hold?,3000
+nt-7673,"which stadium can hold more people than ballymena showgrounds, but less than windsor park?",The Oval
+nt-8085,which other stadiums are in the same city as windsor park?,"['The Oval', 'Seaview', 'Solitude', 'Donegal Celtic Park', 'Tillysburn Park', 'Wilgar Park', 'Newforge Lane', 'Glen Road Heights', 'Upper Braniel', 'Upper Malone']"
+nt-9172,what is the difference between the stadium capacity at taylor's avenue and the stadium capacity at dixon park?,667
+nt-10120,how many total people can fit in windsor park?,"24,734"
+nt-10655,which city has the stadium that can hold the most people?,Belfast
+nt-11077,how many stadiums have a capacity between 6000 and 8000?,10
+nt-12542,how many stadiums are located in belfast?,11
+nt-12550,knockrammer park has the exact same capacity as which other stadium?,Mid Ulster Sports Arena
+nt-13589,which stadium has the largest number of seats?,Windsor Park

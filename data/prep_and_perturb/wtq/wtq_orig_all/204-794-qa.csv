@@ -1,0 +1,13 @@
+id,question,answer
+nt-134,what is the last iec world plugs type in the list?,N
+nt-1783,"what is the number of power rating for type a, b and c",4
+nt-2567,how many types of plug are europlug compatible?,14
+nt-3348,what is the last power rating on the chart?,16 A/250 V
+nt-4896,how many are europlug compatible (yes)?,14
+nt-7526,what is the first type and standard on the chart,"['A', 'NEMA 1-15 unpolarised']"
+nt-8294,what is the average power rating for type e and type f?,16 A/250 V
+nt-8852,how many plugs in the list are not earthed?,9
+nt-9666,how many total standards are there for type b plugs?,3
+nt-10040,how many different types of world plugs are earthed?,18
+nt-10230,which power rating is previous to type d,Socket 0.2 A/250 V Plug Unspecified7
+nt-11005,how many plugs are polarised but not europlug compatible?,10

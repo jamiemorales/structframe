@@ -1,0 +1,10 @@
+id,question,answer
+nt-1115,how many times is 90v listed as the electrical system?,8
+nt-2243,is 08-0av heavier than 08-0lx?,no
+nt-4296,how many have a max speed of 20 but are only dual brakes?,1
+nt-5515,what is the last tops design code on this chart?,08-0SA
+nt-5779,what's the total design variations with vacuum brakes?,2
+nt-7826,what other types of brakes are listed on this chart besides vacuum?,"['dual', 'air']"
+nt-9955,what is the number of class 08 models whos voltage is 90 v,8
+nt-10431,how many designs have a weight of at least 45?,14
+nt-13307,what is the top speed of the class 08,20 mph (32 km/h)

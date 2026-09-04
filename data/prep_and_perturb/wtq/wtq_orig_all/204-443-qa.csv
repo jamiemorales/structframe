@@ -1,0 +1,11 @@
+id,question,answer
+nt-249,"how many games were attended by at least 60,000 people?",6
+nt-1410,"which game sites had an attendance lower than 50,000","['The Meadowlands', 'Georgia Dome', 'RCA Dome', 'Kingdome', 'Foxboro Stadium', 'Astrodome', 'The Meadowlands']"
+nt-3138,how many games were played at the meadowlands?,8
+nt-3176,total number of attendees at the two games against the new england patriots during the season,108079
+nt-3917,what is the difference in attendance between the first and last game of the season?,42432
+nt-4743,name the game site with the highest number of attendance.,Rich Stadium
+nt-6158,which game site had the lowest number of attendance?,The Meadowlands
+nt-6912,number of points the jets scored against atlanta and buffalo in the season,39
+nt-8015,what is the date for the first game played in the meadowlands?,"September 10, 1995"
+nt-11812,team that scored more than 40 points against the jets that is not the miami dolphins,Oakland Raiders

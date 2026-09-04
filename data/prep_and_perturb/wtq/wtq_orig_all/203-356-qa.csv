@@ -1,0 +1,13 @@
+id,question,answer
+nt-566,what is the first sensor size in the table?,"1/10"""
+nt-1359,how many types have a height greater than 5 mm?,29
+nt-2517,how many sensors have a crop area of less than 1.0?,8
+nt-2878,"what is the different in area between the 1/10"" and the 1/8""?",.69
+nt-3615,"which is wider; the blackmagic pocket cinema camera or the 1/2.7""?",Blackmagic Pocket Cinema Camera
+nt-6008,which has a larger diagonal: super 8mm film or imax?,IMAX film frame
+nt-7803,which sensor has the largest area?,IMAX film frame
+nt-8170,"how long is the diagonal size of a 1/10"" sensor?",1.60
+nt-8910,"what is listed next after the 1/1.6"" type?","2/3"" (Nokia Lumia 1020, Fujifilm X-S1, X20, XF1)"
+nt-10377,does any image frame have the same height as the nokia lumia 720?,no
+nt-12621,what are the only two types with a crop factor over 20?,"['1/10""', '1/8""']"
+nt-13567,which image frame has the largest crop factor?,"1/10"""

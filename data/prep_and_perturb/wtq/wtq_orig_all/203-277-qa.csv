@@ -1,0 +1,13 @@
+id,question,answer
+nt-704,how many wrestlers had a time of 6:47?,3
+nt-2961,how many lasted at least 6 minutes?,4
+nt-2989,how many matches lasted at least 4 minutes?,6
+nt-4887,how many lasted less than 5 minutes?,3
+nt-5606,alex shelly and robert roode had the same time as which other wrestler?,Eric Young
+nt-7130,the difference in time between junior fatu and kaz?,2:32
+nt-8678,which wrestler lasted the least amount of time in part two of battle royal?,James Storm
+nt-9782,how long was the match in which kaz was eliminated by robert roode?,05:32
+nt-10083,how many wrestlers entered the battle royal?,8
+nt-11859,wrestler junior fatu was eliminated by a total of how many wrestlers?,5
+nt-12688,which wrestlers did not get eliminated in part two of battle royal?,"['Robert Roode', 'Eric Young']"
+nt-13943,who entered before robert roode?,Junior Fatu

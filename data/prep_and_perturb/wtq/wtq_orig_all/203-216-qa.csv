@@ -1,0 +1,9 @@
+id,question,answer
+nt-450,how many more general acute care hospitals are there in california than rehabilitation hospitals?,33
+nt-3465,how many hospital's have at least 600 beds?,17
+nt-4128,which type of hospitals are the same as grossmont hospital?,General Acute Care
+nt-7486,"what two hospitals holding consecutive rankings of 8 and 9 respectively, both provide 1200 hospital beds?","['Laguna Honda Hospital Rehabilitation Center', 'Atascadero State Hospital']"
+nt-8183,how much larger (in number of beds) was the largest hospital in california than the 50th largest?,1071
+nt-10878,what hospital in los angeles county providing hospital beds specifically for rehabilitation is ranked at least among the top 10 hospitals?,Lanterman Developmental Center
+nt-11034,"does patton state hospital in the city of patton in san bernardino county have more mental health hospital beds than atascadero state hospital in atascadero, san luis obispo county?",yes
+nt-11538,"how many hospitals have at least 1,000 beds?",11

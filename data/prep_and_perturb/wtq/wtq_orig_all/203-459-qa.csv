@@ -1,0 +1,12 @@
+id,question,answer
+nt-545,"after sedan, which township has the next highest population?",Jefferson
+nt-589,which township has the most land area?,Belleville
+nt-2721,which township has the least in population?,Lafayette
+nt-2937,how many townships have no water area?,5
+nt-5060,how many of the townships have their water area as 0 km?,5
+nt-6723,which township has the least population density?,Lafayette
+nt-7445,which township has the greatest population total?,Sedan
+nt-10027,which township has his population as 834?,Jefferson
+nt-10658,which township has the same land area as center?,"['Caneyville', 'Jefferson', 'Summit']"
+nt-11648,the town with the largest population desnsity,Sedan
+nt-11663,the town with at most 1660 total population,Sedan

@@ -1,0 +1,7 @@
+id,question,answer
+nt-2076,the half-bridge's energy storage is not a transformer but what?,Inductor
+nt-3296,what is one type that has at least a relative cost of 1.0?,Flyback
+nt-8709,which power supply can handle the most consecutive watts?,"Resonant, zero voltage switched"
+nt-10325,which type is the most in power and input range,Full-bridge
+nt-10997,is the relative cost of the flyback above or below 1.5?,below
+nt-13789,how many volts can the flyback handle at most?,600

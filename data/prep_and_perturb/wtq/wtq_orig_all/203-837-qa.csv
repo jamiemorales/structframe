@@ -1,0 +1,9 @@
+id,question,answer
+nt-264,what is the number of buildings under 200 ft?,1
+nt-1920,"which is taller, the aep building or the one columbus center?",AEP Building
+nt-2595,what number of floors does the leveque tower have?,47
+nt-2786,what is the tallest building in columbus?,Rhodes State Office Tower
+nt-3690,which buildings are taller than 500 ft?,"['Rhodes State Office Tower', 'LeVeque Tower', 'William Green Building', 'Huntington Center', 'Vern Riffe State Office Tower']"
+nt-12387,how many floors does the capitol square have?,26
+nt-13352,which is the tallest building?,Rhodes State Office Tower
+nt-13949,how many buildings on this table are taller than 450 feet?,8

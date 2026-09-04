@@ -1,0 +1,224 @@
+{
+  "num_questions": 1000,
+  "num_tables": 708,
+  "questions_per_table": {
+    "mean": 1.4124293785310735,
+    "median": 1.0,
+    "min": 1,
+    "max": 5,
+    "pct_tables_with_1_question": 0.6793785310734464,
+    "top5_questions_per_table": [
+      5,
+      5,
+      5,
+      4,
+      4
+    ]
+  },
+  "table_shape": {
+    "rows": {
+      "mean": 25.507062146892654,
+      "median": 14.0,
+      "min": 4,
+      "max": 448
+    },
+    "cols": {
+      "mean": 6.313559322033898,
+      "median": 6.0,
+      "min": 3,
+      "max": 21
+    }
+  },
+  "drops": {
+    "multi_match": 2286,
+    "table_skipped_not_in_allowlist": 81,
+    "no_match": 4746,
+    "multi_answer_rejected": 417,
+    "header_match": 7
+  },
+  "example_tables": [
+    {
+      "table_id": "204-655",
+      "num_rows": 12,
+      "num_cols": 4,
+      "num_questions_in_sample": 5,
+      "header": [
+        "Year",
+        "Winner",
+        "Album",
+        "Other finalists"
+      ],
+      "rows_preview": [
+        [
+          "2002",
+          "Che Fu",
+          "Navigator",
+          "Dark Tower – Canterbury Drafts"
+        ],
+        [
+          "2003",
+          "Nesian Mystik",
+          "Polysaturated",
+          "Deceptikonz – Elimination P-Money – Big Things"
+        ],
+        [
+          "2004",
+          "Scribe",
+          "The Crusader",
+          "King Kapisi – 2nd Round Testament Mareko – White Sunday"
+        ]
+      ]
+    },
+    {
+      "table_id": "203-409",
+      "num_rows": 448,
+      "num_cols": 6,
+      "num_questions_in_sample": 1,
+      "header": [
+        "Rank",
+        "Representative",
+        "Party",
+        "District",
+        "Seniority date",
+        "Notes"
+      ],
+      "rows_preview": [
+        [
+          "1",
+          "John Dingell",
+          "D",
+          "MI-15",
+          "December 13, 1955",
+          "Dean of the House"
+        ],
+        [
+          "2",
+          "John Conyers",
+          "D",
+          "MI-14",
+          "January 3, 1965",
+          "Chair of the Judiciary Committee Dean of the Congressional Black Caucus"
+        ],
+        [
+          "3",
+          "Dave Obey",
+          "D",
+          "WI-7",
+          "April 1, 1969",
+          "Chair of the Appropriations Committee"
+        ]
+      ]
+    },
+    {
+      "table_id": "204-292",
+      "num_rows": 15,
+      "num_cols": 21,
+      "num_questions_in_sample": 1,
+      "header": [
+        "No.",
+        "Name",
+        "Class",
+        "Games",
+        "Minutes",
+        "Points",
+        "2 Points",
+        "2 Points",
+        "3 Points",
+        "3 Points",
+        "Free throws",
+        "Free throws",
+        "Rebounds",
+        "Rebounds",
+        "Rebounds",
+        "Assists",
+        "Turnovers",
+        "Steals",
+        "Blocked Shots",
+        "Personal Fouls",
+        "Fouls Drawn"
+      ],
+      "rows_preview": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Made/Attempts",
+          "%",
+          "Made/Attempts",
+          "%",
+          "Made/Attempts",
+          "%",
+          "Offensive",
+          "Defensive",
+          "Total",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "Sarah Vinci",
+          "1.0",
+          "7",
+          "125",
+          "8",
+          "4/9",
+          "44",
+          "–/–",
+          "—",
+          "–/–",
+          "—",
+          "2",
+          "6",
+          "8",
+          "1",
+          "2",
+          "2",
+          "1",
+          "4",
+          "1"
+        ],
+        [
+          "5",
+          "Cobi Crispin",
+          "4.0",
+          "7",
+          "180",
+          "72",
+          "33/77",
+          "43",
+          "–/–",
+          "—",
+          "6/14",
+          "43",
+          "13",
+          "34",
+          "47",
+          "11",
+          "13",
+          "4",
+          "1",
+          "18",
+          "17"
+        ]
+      ]
+    }
+  ],
+  "seed": 42,
+  "target_n": 1000,
+  "wtq_dir": "..data\\wtq\\wtq_orig_all",
+  "constraints": [
+    "single-valued answer (reject list/delimiter markers: []{}|;\\n\\t)",
+    "answer matches exactly one BODY cell (unique match)",
+    "header matches rejected (strict)",
+    "casefold_match=True",
+    "tables must be rectangular (ragged skipped) or allowlist-filtered"
+  ],
+  "allowlist": "..data\\wtq\\wtq_orig_all\\wtq_tables_allowlist.txt"
+}

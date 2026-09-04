@@ -1,0 +1,13 @@
+id,question,answer
+nt-251,what is the total number of gold medals awarded?,33
+nt-287,tell me the number of gold medals the dominican republic won.,1
+nt-1467,"who received more total medals, ecuador or chile?",Chile
+nt-2653,how many bronze medals did el salvador win?,2
+nt-3833,who won the most total medals?,Venezuela
+nt-5928,which nation received the least number of gold medals?,Colombia
+nt-6339,which is the only country to not receive a gold medal?,Colombia
+nt-7013,"who won more silvers, venezuela or chile?",Venezuela
+nt-10108,did peru win more or less gold medals than chile?,more
+nt-12641,what was the average number of gold medals received by a nation?,3.66
+nt-13441,which county had the most bronze medals?,Peru
+nt-13775,name the countries that had at least 5 gold medals,"['Venezuela', 'Guatemala', 'Peru']"

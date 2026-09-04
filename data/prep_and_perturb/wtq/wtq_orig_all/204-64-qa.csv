@@ -1,0 +1,13 @@
+id,question,answer
+nt-359,how many different languages are listed?,3
+nt-3880,which place is the largest in area and where afrikaans is spoken?,Theunissen
+nt-6323,what is the combined population of makeleketla and theunissen?,8296
+nt-7908,what language is spoken in the place with the largest population?,Sotho
+nt-8477,what other languages are listed in the table besides sotho?,"['Afrikaans', 'Tswana']"
+nt-8691,how many places speak sotho?,12
+nt-10861,what is the difference in population between fora and masilo,14373
+nt-11161,what is the least population listed in the table?,151
+nt-11385,which place had the largest population?,Masilo
+nt-11756,how many people live in beatrix mine?,2492
+nt-13273,is the population of brandfort the same as the population of boipatong?,no
+nt-13380,which place is larger (in area) than theunissen?,Winburg

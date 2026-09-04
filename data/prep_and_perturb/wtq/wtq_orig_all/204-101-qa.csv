@@ -1,0 +1,9 @@
+id,question,answer
+nt-1250,what's the number of songs that e-swift produced?,8
+nt-2418,what are some songs that are not produced by e-swift?,"['""Turn Tha Party Out""', '""Mary Jane""']"
+nt-3904,what is the number of songs with a length over 4 minutes?,2
+nt-5730,"how long is the song ""likwit""?",2:34
+nt-7507,what are the number of times e-swift appears under producers?,8
+nt-11452,"which song is longer, ""turn tha party out"" or ""only when i'm drunk""?","""Only When I'm Drunk"""
+nt-13850,how many songs have more than one sample?,3
+nt-13976,what is the title listed before mary jane?,"""Make Room"""

@@ -1,0 +1,9 @@
+id,question,answer
+nt-48,what is the current total number of seats in the federal parliament?,630
+nt-99,how many elections had at least a 0.2 percentage of constituency votes?,9
+nt-2185,how many times were the % of constituency votes at least 1.0?,5
+nt-2997,what was the top year for party list votes?,1969
+nt-3224,"in the year ____, no constituency data was available.",1980
+nt-3564,which election year had the least percentage of party list votes?,"['1980', '1983']"
+nt-8058,after 1983 when is the next time the % of constituency was 0.1?,1998
+nt-10521,what was the year of the last election according to this chart?,2013

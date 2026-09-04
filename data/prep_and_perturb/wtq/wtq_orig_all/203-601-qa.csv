@@ -1,0 +1,7 @@
+id,question,answer
+nt-79,what are the number of times antonov is listed as the manufacturer?,8
+nt-926,what year did the first model have its first flight?,2007
+nt-1444,"which manufacturer built a model that had a max range over 5,000 km?","['Airbus', 'Alenia', 'Antonov', 'AVIC', 'CASA/Indonesian Aerospace', 'CASA', 'Embraer', 'Kawasaki', 'Lockheed']"
+nt-7069,what is the top cruise speed listed?,912
+nt-9287,is the max range of the c-5 galaxy greater than the max range of the c-1 trader?,yes
+nt-10955,what is the name of the last model listed on this chart?,UAC/HAL Multirole Transport Aircraft

@@ -1,0 +1,13 @@
+id,question,answer
+nt-278,how many people were born in 1976?,2
+nt-459,how many winners have been at least 30 years old?,7
+nt-1420,who was the winner immediately before ron ng?,Raymond Lam
+nt-2227,how many winners were there from 1998 to 2012?,13
+nt-3036,who was the next winner after jin au-yeung in 2011?,Oscar Leung
+nt-4417,who was the youngest person to receive this award?,Raymond Lam
+nt-4449,name all the winners whose awarding age was more than 28 years.,"['Nick Cheung', 'Chin Kar Lok', 'Moses Chan', 'Kenneth Ma', 'Amigo Choi', 'Wong Cho Lam', 'Ngo Ka-nin', 'Raymond Wong', 'Jin Au-Yeung', 'Oscar Leung']"
+nt-8642,how many winners were born after 1972?,10
+nt-10156,how many winners were born in 1979?,4
+nt-11209,tell me the only player born in 1982.,Jin Au-Yeung
+nt-12833,name a player who is the same number of years old as choi.,Wong Cho Lam
+nt-13008,who else won this award the same year as nick cheung?,Chin Kar Lok

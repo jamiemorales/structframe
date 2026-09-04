@@ -1,0 +1,11 @@
+id,question,answer
+nt-713,number of teams above 9 medals,3
+nt-1042,nations that had 10 or more medals each,"['Cuba', 'Jamaica', 'Mexico']"
+nt-3630,the nation before mexico in the table,Puerto Rico
+nt-5017,largest medal differential between countries,31
+nt-6302,which country was awarded more than 5 silver medals?,Cuba
+nt-7197,which team had four gold models and one bronze medal?,Puerto Rico
+nt-8107,only team to have more than 30 medals,Cuba
+nt-9390,what is the difference in medals between cuba and mexico?,22
+nt-9606,who had more silvers? colmbia or the bahamas,Colombia
+nt-12125,what is the total number of gold medals awarded between these 11 countries?,32

@@ -1,0 +1,8 @@
+id,question,answer
+nt-273,"which model has a thrust of at least 12,000 kg?",AL-31
+nt-2045,what is the difference in thrust between the al-7 and al-21?,"4,500 kg"
+nt-3724,what model is listed first in the table?,RTD-1/VDR-2
+nt-3739,what model was dated before model s-18/vdr-3?,RTD-1/VDR-2
+nt-5771,what model is listed next after tr-2?,TR-3 and AL-5
+nt-8352,what model names were dated after 1960?,"['AL-21', 'AL-31']"
+nt-11577,what was the top thrust achieved by a lyul'ka engine before 1980?,"13,300 kg"

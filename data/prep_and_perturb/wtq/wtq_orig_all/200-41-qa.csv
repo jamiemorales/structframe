@@ -1,0 +1,4 @@
+id,question,answer
+nt-975,list the encoding binaries for the first five integers in elias gamma encoding.,"['1', '010', '011', '00100', '00101']"
+nt-8084,what is the implied probability of 8 = 23 + 0?,1/128
+nt-9513,the first five implied probabilities of elias gamma coding.,"['1/2', '1/8', '1/8', '1/32', '1/32']"

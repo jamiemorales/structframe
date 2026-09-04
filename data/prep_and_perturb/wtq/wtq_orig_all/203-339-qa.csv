@@ -1,0 +1,14 @@
+id,question,answer
+nt-206,what car achieved the highest qual?,40
+nt-3543,what is the most common cause for a retired car?,Running
+nt-4421,"in how many indy 500 races, has jones been flagged?",1
+nt-5386,how many total laps have been driven in the indy 500?,1130
+nt-5401,in which years did he lead the race the least?,"['1965', '1966']"
+nt-5768,what car ranked #1 from 1962-1963?,98
+nt-6308,how many times did he finish in the top three?,2
+nt-7122,what year(s) did parnelli finish at least 4th or better?,"['1963', '1965']"
+nt-7918,what is the difference between the qualfying time in 1967 and 1965?,7.45
+nt-7955,how many consecutive years did parnelli place in the top 5?,5
+nt-9103,what was his best finish before his first win?,7
+nt-11413,number of times to finish the races running.,3
+nt-13512,"previous to 1965, when did jones have a number 5 start at the indy 500?",1961

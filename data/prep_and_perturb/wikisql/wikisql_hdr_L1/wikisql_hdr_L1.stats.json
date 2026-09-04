@@ -1,0 +1,660 @@
+{
+  "audit_path": "wikisql_hdr_L1.audit.jsonl",
+  "tables": 972,
+  "columns_total": 6136,
+  "columns_per_table": {
+    "mean": 6.31275720164609
+  },
+  "collisions": {
+    "tables_with_collisions": 10,
+    "pct_tables_with_collisions": 0.0102880658436214,
+    "collisions_total": 11,
+    "collisions_per_table_mean": 0.01131687242798354
+  },
+  "header_length_chars": {
+    "before": {
+      "mean": 8.817633637548893,
+      "median": 7.0,
+      "min": 1,
+      "max": 65
+    },
+    "after": {
+      "mean": 8.058670143415906,
+      "median": 7.0,
+      "min": 1,
+      "max": 58
+    },
+    "reduction": {
+      "mean": 0.7589634941329857,
+      "median": 0.0,
+      "min": -2,
+      "max": 15
+    }
+  },
+  "header_length_tokens": {
+    "before": {
+      "mean": 1.523142112125163,
+      "median": 1.0,
+      "min": 1,
+      "max": 11
+    },
+    "after": {
+      "mean": 1.473761408083442,
+      "median": 1.0,
+      "min": 1,
+      "max": 10
+    },
+    "reduction": {
+      "mean": 0.04938070404172099,
+      "median": 0.0,
+      "min": -3,
+      "max": 3
+    }
+  },
+  "top_outputs": [
+    [
+      "DT",
+      269
+    ],
+    [
+      "SCR",
+      177
+    ],
+    [
+      "YR",
+      98
+    ],
+    [
+      "RECORD",
+      98
+    ],
+    [
+      "OPPONENT",
+      97
+    ],
+    [
+      "RESULT",
+      96
+    ],
+    [
+      "PLAYER",
+      87
+    ],
+    [
+      "NAME",
+      76
+    ],
+    [
+      "VENUE",
+      76
+    ],
+    [
+      "COUNTRY",
+      68
+    ],
+    [
+      "LOCATION",
+      63
+    ],
+    [
+      "TEAM",
+      60
+    ],
+    [
+      "POSITION",
+      56
+    ],
+    [
+      "ATTENDANCE",
+      56
+    ],
+    [
+      "HOME TEAM",
+      54
+    ],
+    [
+      "AWAY TEAM",
+      52
+    ],
+    [
+      "TOURNAMENT",
+      50
+    ],
+    [
+      "TITLE",
+      48
+    ],
+    [
+      "ROUND",
+      45
+    ],
+    [
+      "GAME",
+      43
+    ],
+    [
+      "CROWD",
+      37
+    ],
+    [
+      "POINTS",
+      36
+    ],
+    [
+      "RANK",
+      36
+    ],
+    [
+      "HOME TEAM SCR",
+      34
+    ],
+    [
+      "AWAY TEAM SCR",
+      34
+    ],
+    [
+      "PLACE",
+      33
+    ],
+    [
+      "PAR",
+      31
+    ],
+    [
+      "DIRECTED",
+      30
+    ],
+    [
+      "WRITTEN",
+      30
+    ],
+    [
+      "TIME",
+      30
+    ],
+    [
+      "ORIGINAL AIR DT",
+      28
+    ],
+    [
+      "LOCATION ATTENDANCE",
+      28
+    ],
+    [
+      "SURFACE",
+      28
+    ],
+    [
+      "WEEK",
+      27
+    ],
+    [
+      "SEASON",
+      26
+    ],
+    [
+      "HIGH POINTS",
+      25
+    ],
+    [
+      "HIGH REBOUNDS",
+      25
+    ],
+    [
+      "EPISODE",
+      25
+    ],
+    [
+      "HIGH ASSISTS",
+      24
+    ],
+    [
+      "DISTRICT",
+      23
+    ],
+    [
+      "EVENT",
+      23
+    ],
+    [
+      "NATIONALITY",
+      22
+    ],
+    [
+      "PICK",
+      22
+    ],
+    [
+      "TYPE",
+      21
+    ],
+    [
+      "COMPETITION",
+      21
+    ],
+    [
+      "PARTY",
+      21
+    ],
+    [
+      "CITY",
+      21
+    ],
+    [
+      "OUTCOME",
+      21
+    ],
+    [
+      "NO",
+      20
+    ],
+    [
+      "COLLEGE",
+      20
+    ]
+  ],
+  "top_inputs": [
+    [
+      "Date",
+      266
+    ],
+    [
+      "Score",
+      177
+    ],
+    [
+      "Year",
+      98
+    ],
+    [
+      "Record",
+      98
+    ],
+    [
+      "Result",
+      96
+    ],
+    [
+      "Opponent",
+      95
+    ],
+    [
+      "Player",
+      87
+    ],
+    [
+      "Name",
+      76
+    ],
+    [
+      "Venue",
+      76
+    ],
+    [
+      "Country",
+      68
+    ],
+    [
+      "Location",
+      63
+    ],
+    [
+      "Team",
+      60
+    ],
+    [
+      "Position",
+      56
+    ],
+    [
+      "Attendance",
+      56
+    ],
+    [
+      "Home team",
+      52
+    ],
+    [
+      "Away team",
+      50
+    ],
+    [
+      "Tournament",
+      50
+    ],
+    [
+      "Title",
+      48
+    ],
+    [
+      "Round",
+      45
+    ],
+    [
+      "Game",
+      42
+    ],
+    [
+      "Crowd",
+      37
+    ],
+    [
+      "Rank",
+      35
+    ],
+    [
+      "Home team score",
+      34
+    ],
+    [
+      "Away team score",
+      34
+    ],
+    [
+      "Points",
+      33
+    ],
+    [
+      "Place",
+      33
+    ],
+    [
+      "To par",
+      31
+    ],
+    [
+      "Directed by",
+      30
+    ],
+    [
+      "Written by",
+      30
+    ],
+    [
+      "Time",
+      30
+    ],
+    [
+      "Surface",
+      28
+    ],
+    [
+      "Original air date",
+      27
+    ],
+    [
+      "High points",
+      24
+    ],
+    [
+      "High rebounds",
+      24
+    ],
+    [
+      "Week",
+      24
+    ],
+    [
+      "District",
+      23
+    ],
+    [
+      "High assists",
+      23
+    ],
+    [
+      "Location Attendance",
+      23
+    ],
+    [
+      "Event",
+      23
+    ],
+    [
+      "Nationality",
+      22
+    ],
+    [
+      "Season",
+      22
+    ],
+    [
+      "Episode",
+      22
+    ],
+    [
+      "Competition",
+      21
+    ],
+    [
+      "Party",
+      21
+    ],
+    [
+      "City",
+      21
+    ],
+    [
+      "Outcome",
+      21
+    ],
+    [
+      "College",
+      20
+    ],
+    [
+      "Club",
+      20
+    ],
+    [
+      "Home",
+      20
+    ],
+    [
+      "Type",
+      19
+    ]
+  ],
+  "examples_largest_reductions": [
+    {
+      "table_id": "1-24346010-1",
+      "old": "Russian (Вѣликорускій)",
+      "new": "RUSSIAN",
+      "char_before": 22,
+      "char_after": 7,
+      "char_reduction": 15,
+      "tok_before": 2,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-24346010-1",
+      "old": "Belarusian (Бѣлорускій)",
+      "new": "BELARUSIAN",
+      "char_before": 23,
+      "char_after": 10,
+      "char_reduction": 13,
+      "tok_before": 2,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-17690549-3",
+      "old": "Career with the franchise [b ]",
+      "new": "CAREER FRANCHISE B",
+      "char_before": 30,
+      "char_after": 18,
+      "char_reduction": 12,
+      "tok_before": 6,
+      "tok_after": 3
+    },
+    {
+      "table_id": "1-186462-1",
+      "old": "International Alphabet of Sanskrit Transliteration",
+      "new": "INTL ALPHABET SANSKRIT TRANSLITERATION",
+      "char_before": 50,
+      "char_after": 38,
+      "char_reduction": 12,
+      "tok_before": 5,
+      "tok_after": 4
+    },
+    {
+      "table_id": "2-15978776-3",
+      "old": "Number of Wards/ Branches in Arkansas",
+      "new": "NO WARDS BRANCHES ARKANSAS",
+      "char_before": 37,
+      "char_after": 26,
+      "char_reduction": 11,
+      "tok_before": 6,
+      "tok_after": 4
+    },
+    {
+      "table_id": "1-14752049-6",
+      "old": "International tourist arrivals (2012)",
+      "new": "INTL TOURIST ARRIVALS 2012",
+      "char_before": 37,
+      "char_after": 26,
+      "char_reduction": 11,
+      "tok_before": 4,
+      "tok_after": 4
+    },
+    {
+      "table_id": "1-14752049-6",
+      "old": "International tourist arrivals (2011)",
+      "new": "INTL TOURIST ARRIVALS 2011",
+      "char_before": 37,
+      "char_after": 26,
+      "char_reduction": 11,
+      "tok_before": 4,
+      "tok_after": 4
+    },
+    {
+      "table_id": "2-11783766-4",
+      "old": "Date of Birth (Age)",
+      "new": "DT B AGE",
+      "char_before": 19,
+      "char_after": 8,
+      "char_reduction": 11,
+      "tok_before": 4,
+      "tok_after": 3
+    },
+    {
+      "table_id": "2-15149189-2",
+      "old": "Date of Birth (Age)",
+      "new": "DT B AGE",
+      "char_before": 19,
+      "char_after": 8,
+      "char_reduction": 11,
+      "tok_before": 4,
+      "tok_after": 3
+    },
+    {
+      "table_id": "2-11873520-1",
+      "old": "Place of Birth",
+      "new": "POB",
+      "char_before": 14,
+      "char_after": 3,
+      "char_reduction": 11,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-24346010-1",
+      "old": "Polish (Польскій)",
+      "new": "POLISH",
+      "char_before": 17,
+      "char_after": 6,
+      "char_reduction": 11,
+      "tok_before": 2,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-12165278-1",
+      "old": "percentage (%)",
+      "new": "PCT",
+      "char_before": 14,
+      "char_after": 3,
+      "char_reduction": 11,
+      "tok_before": 2,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-18517323-1",
+      "old": "Reserved for ( SC / ST /None)",
+      "new": "RESERVED SC ST NONE",
+      "char_before": 29,
+      "char_after": 19,
+      "char_reduction": 10,
+      "tok_before": 7,
+      "tok_after": 4
+    },
+    {
+      "table_id": "1-26493520-3",
+      "old": "Episode number (Production number)",
+      "new": "EPISODE NO PRODUCTION NO",
+      "char_before": 34,
+      "char_after": 24,
+      "char_reduction": 10,
+      "tok_before": 4,
+      "tok_after": 4
+    },
+    {
+      "table_id": "1-25182437-1",
+      "old": "Date of birth",
+      "new": "DOB",
+      "char_before": 13,
+      "char_after": 3,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-26267849-11",
+      "old": "Percentage of votes",
+      "new": "PCT VOTES",
+      "char_before": 19,
+      "char_after": 9,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 2
+    },
+    {
+      "table_id": "2-17759945-9",
+      "old": "Date of Birth",
+      "new": "DOB",
+      "char_before": 13,
+      "char_after": 3,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-17774593-2",
+      "old": "Date of Birth",
+      "new": "DOB",
+      "char_before": 13,
+      "char_after": 3,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-17774593-8",
+      "old": "Date of Birth",
+      "new": "DOB",
+      "char_before": 13,
+      "char_after": 3,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-26313243-1",
+      "old": "GDP (PPP) per capita ( Intl. $ ) 2011",
+      "new": "GDP PPP PER CAPITA INTL 2011",
+      "char_before": 37,
+      "char_after": 28,
+      "char_reduction": 9,
+      "tok_before": 9,
+      "tok_after": 6
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+id,question,answer
+nt-2533,how many cities have populations greater than arquata scrivia?,8
+nt-2748,"how many cities have at least 25,000 people?",4
+nt-2789,how many cities have densities at least above 400?,6
+nt-4604,which city has the smallest area?,Serravalle Scrivia
+nt-7672,"which communes have a population above 30,000?","['Alessandria', 'Casale Monferrato']"
+nt-8559,which city has the least density?,Castelnuovo Scrivia
+nt-8697,which commune has the least number of inhabitants?,Castelnuovo Scrivia
+nt-8965,what is the city with the lowest density?,Castelnuovo Scrivia
+nt-9043,which city is the most densely populated?,Acqui Terme
+nt-12602,what is the difference between the population of ovada and the population of serravalle scrivia?,5467
+nt-12731,how many cities do not have lower populations than valenza?,5
+nt-13578,how many people live in tortona?,27476

@@ -1,0 +1,7 @@
+id,question,answer
+nt-1423,what are the number of times hit is listed as the operator?,5
+nt-4286,which terminal was longer (quay length) than terminal 8 west?,Terminal 9 South (CT9S)
+nt-4814,which terminal had more quay cranes than terminal 6?,"['Terminal 7 (CT7)', 'Terminal 9 South (CT9S)']"
+nt-10096,who is the operator of the first terminal listed on this chart?,MTL
+nt-12612,which terminal had the same depth as terminal 1?,"['Terminal 2 (CT2)', 'Terminal 3 (CT3)', 'Terminal 5 (CT5)']"
+nt-13687,how many terminals had at least 8 or more quay cranes?,7

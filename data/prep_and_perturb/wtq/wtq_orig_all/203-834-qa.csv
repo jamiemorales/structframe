@@ -1,0 +1,14 @@
+id,question,answer
+nt-2696,how many cities (census subdivisions) had at least half a million people in 1996?,8
+nt-3494,what is the combined land area of toronto and hamilton?,1747.44
+nt-3522,which province has the most population on the table?,Ontario
+nt-3786,"of the top 10 most heavily populated census subdivisions in 2011, how many located were in ontario?",5
+nt-4337,"between 2006-2011, which subdivision had the largest change in population? (%)",Milton
+nt-5115,"of the municipalities with positive population growth in the years 2006-2011, which had the least growth?",Sault Ste. Marie
+nt-6139,were there more or less people living in ottawa than in vancouver in 2011?,more
+nt-6604,"which census subdivision has a larger land area, edmonton or winnipeg?",Edmonton
+nt-7252,which area covers the most land in square kilometers?,Wood Buffalo
+nt-9361,what was the total population of the five largest cities in the province of ontario in 2006?,4922324
+nt-9920,"what are the only three census subdivisions that had a population over 1,000,000 in 2011?","['Toronto', 'Montreal', 'Calgary']"
+nt-11857,which subdivision is at the top of the list?,Toronto
+nt-12496,what are the only two areas do be given the designation of regional municipality?,"['Halifax', 'Cape Breton']"

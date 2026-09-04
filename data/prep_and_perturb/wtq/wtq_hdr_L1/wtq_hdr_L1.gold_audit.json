@@ -1,0 +1,660 @@
+{
+  "audit_path": "wtq_hdr_L1.audit.jsonl",
+  "tables": 708,
+  "columns_total": 4470,
+  "columns_per_table": {
+    "mean": 6.313559322033898
+  },
+  "collisions": {
+    "tables_with_collisions": 23,
+    "pct_tables_with_collisions": 0.03248587570621469,
+    "collisions_total": 50,
+    "collisions_per_table_mean": 0.07062146892655367
+  },
+  "header_length_chars": {
+    "before": {
+      "mean": 8.282997762863534,
+      "median": 6.0,
+      "min": 0,
+      "max": 53
+    },
+    "after": {
+      "mean": 7.66241610738255,
+      "median": 6.0,
+      "min": 0,
+      "max": 46
+    },
+    "reduction": {
+      "mean": 0.6205816554809843,
+      "median": 0.0,
+      "min": -2,
+      "max": 13
+    }
+  },
+  "header_length_tokens": {
+    "before": {
+      "mean": 1.3986577181208053,
+      "median": 1.0,
+      "min": 0,
+      "max": 10
+    },
+    "after": {
+      "mean": 1.3805369127516778,
+      "median": 1.0,
+      "min": 0,
+      "max": 9
+    },
+    "reduction": {
+      "mean": 0.018120805369127517,
+      "median": 0.0,
+      "min": -2,
+      "max": 3
+    }
+  },
+  "top_outputs": [
+    [
+      "DT",
+      117
+    ],
+    [
+      "YR",
+      106
+    ],
+    [
+      "NOTES",
+      105
+    ],
+    [
+      "RANK",
+      105
+    ],
+    [
+      "NAME",
+      103
+    ],
+    [
+      "TOT",
+      60
+    ],
+    [
+      "NO",
+      55
+    ],
+    [
+      "OPPONENT",
+      55
+    ],
+    [
+      "LOCATION",
+      54
+    ],
+    [
+      "POSITION",
+      52
+    ],
+    [
+      "RESULT",
+      51
+    ],
+    [
+      "SCR",
+      48
+    ],
+    [
+      "#",
+      48
+    ],
+    [
+      "NATION",
+      45
+    ],
+    [
+      "TEAM",
+      43
+    ],
+    [
+      "TIME",
+      43
+    ],
+    [
+      "GOLD",
+      39
+    ],
+    [
+      "SILVER",
+      39
+    ],
+    [
+      "BRONZE",
+      39
+    ],
+    [
+      "ATTENDANCE",
+      38
+    ],
+    [
+      "VENUE",
+      37
+    ],
+    [
+      "POINTS",
+      36
+    ],
+    [
+      "PLAYER",
+      36
+    ],
+    [
+      "NATIONALITY",
+      35
+    ],
+    [
+      "TITLE",
+      33
+    ],
+    [
+      "POS",
+      32
+    ],
+    [
+      "COMPETITION",
+      29
+    ],
+    [
+      "COUNTRY",
+      28
+    ],
+    [
+      "RECORD",
+      26
+    ],
+    [
+      "",
+      25
+    ],
+    [
+      "PLACE",
+      25
+    ],
+    [
+      "DRIVER",
+      23
+    ],
+    [
+      "TYPE",
+      23
+    ],
+    [
+      "LAPS",
+      22
+    ],
+    [
+      "WEEK",
+      22
+    ],
+    [
+      "SEASON",
+      20
+    ],
+    [
+      "WINNER",
+      19
+    ],
+    [
+      "POPULATION",
+      16
+    ],
+    [
+      "ATHLETE",
+      16
+    ],
+    [
+      "PARTY",
+      16
+    ],
+    [
+      "EVENT",
+      15
+    ],
+    [
+      "GRID",
+      15
+    ],
+    [
+      "ROUND",
+      15
+    ],
+    [
+      "TIME RETIRED",
+      14
+    ],
+    [
+      "CAR",
+      14
+    ],
+    [
+      "ROLE",
+      13
+    ],
+    [
+      "DIVISION",
+      13
+    ],
+    [
+      "CITY",
+      12
+    ],
+    [
+      "HOME TEAM",
+      11
+    ],
+    [
+      "ALBUM",
+      11
+    ]
+  ],
+  "top_inputs": [
+    [
+      "Date",
+      115
+    ],
+    [
+      "Year",
+      109
+    ],
+    [
+      "Name",
+      106
+    ],
+    [
+      "Rank",
+      104
+    ],
+    [
+      "Notes",
+      103
+    ],
+    [
+      "Total",
+      60
+    ],
+    [
+      "Position",
+      53
+    ],
+    [
+      "Location",
+      52
+    ],
+    [
+      "Result",
+      51
+    ],
+    [
+      "Score",
+      50
+    ],
+    [
+      "Opponent",
+      49
+    ],
+    [
+      "#",
+      48
+    ],
+    [
+      "Nation",
+      45
+    ],
+    [
+      "Team",
+      43
+    ],
+    [
+      "Time",
+      43
+    ],
+    [
+      "Gold",
+      39
+    ],
+    [
+      "Silver",
+      39
+    ],
+    [
+      "Bronze",
+      39
+    ],
+    [
+      "Attendance",
+      37
+    ],
+    [
+      "Venue",
+      37
+    ],
+    [
+      "Points",
+      36
+    ],
+    [
+      "Player",
+      36
+    ],
+    [
+      "Nationality",
+      35
+    ],
+    [
+      "Title",
+      33
+    ],
+    [
+      "Competition",
+      29
+    ],
+    [
+      "Country",
+      28
+    ],
+    [
+      "Record",
+      26
+    ],
+    [
+      "",
+      25
+    ],
+    [
+      "Place",
+      25
+    ],
+    [
+      "No.",
+      24
+    ],
+    [
+      "Driver",
+      23
+    ],
+    [
+      "Laps",
+      22
+    ],
+    [
+      "Week",
+      22
+    ],
+    [
+      "Type",
+      22
+    ],
+    [
+      "Season",
+      20
+    ],
+    [
+      "Pos",
+      19
+    ],
+    [
+      "Winner",
+      18
+    ],
+    [
+      "No",
+      18
+    ],
+    [
+      "Athlete",
+      16
+    ],
+    [
+      "Party",
+      16
+    ],
+    [
+      "Population",
+      15
+    ],
+    [
+      "Event",
+      15
+    ],
+    [
+      "Grid",
+      15
+    ],
+    [
+      "Round",
+      15
+    ],
+    [
+      "Votes",
+      15
+    ],
+    [
+      "Number",
+      15
+    ],
+    [
+      "Time/Retired",
+      14
+    ],
+    [
+      "Role",
+      13
+    ],
+    [
+      "Pos.",
+      13
+    ],
+    [
+      "Division",
+      13
+    ]
+  ],
+  "examples_largest_reductions": [
+    {
+      "table_id": "203-112",
+      "old": "Percentage of lead shot in 30-inch circle at 40 yards",
+      "new": "PCT LEAD SHOT 30 INCH CIRCLE AT 40 YARDS",
+      "char_before": 53,
+      "char_after": 40,
+      "char_reduction": 13,
+      "tok_before": 10,
+      "tok_after": 9
+    },
+    {
+      "table_id": "203-89",
+      "old": "Name (Birth–Death)",
+      "new": "NAME B",
+      "char_before": 18,
+      "char_after": 6,
+      "char_reduction": 12,
+      "tok_before": 2,
+      "tok_after": 2
+    },
+    {
+      "table_id": "204-753",
+      "old": "Date of Birth (Age)",
+      "new": "DT B AGE",
+      "char_before": 19,
+      "char_after": 8,
+      "char_reduction": 11,
+      "tok_before": 4,
+      "tok_after": 3
+    },
+    {
+      "table_id": "203-88",
+      "old": "percentage (%)",
+      "new": "PCT",
+      "char_before": 14,
+      "char_after": 3,
+      "char_reduction": 11,
+      "tok_before": 2,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-481",
+      "old": "Date of birth",
+      "new": "DOB",
+      "char_before": 13,
+      "char_after": 3,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-755",
+      "old": "Percentage of votes",
+      "new": "PCT VOTES",
+      "char_before": 19,
+      "char_after": 9,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 2
+    },
+    {
+      "table_id": "204-517",
+      "old": "Date of birth",
+      "new": "DOB",
+      "char_before": 13,
+      "char_after": 3,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "204-812",
+      "old": "Date of birth",
+      "new": "DOB",
+      "char_before": 13,
+      "char_after": 3,
+      "char_reduction": 10,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-54",
+      "old": "Revenues as % exports of goods and services 2003",
+      "new": "REVENUES AS EXPORTS GOODS SERVICES 2003",
+      "char_before": 48,
+      "char_after": 39,
+      "char_reduction": 9,
+      "tok_before": 9,
+      "tok_after": 6
+    },
+    {
+      "table_id": "203-54",
+      "old": "% Direct and indirect employment in tourism 2005",
+      "new": "DIRECT INDIRECT EMPLOYMENT TOURISM 2005",
+      "char_before": 48,
+      "char_after": 39,
+      "char_reduction": 9,
+      "tok_before": 8,
+      "tok_after": 5
+    },
+    {
+      "table_id": "203-562",
+      "old": "Total no. of seats in Assembly",
+      "new": "TOT NO SEATS ASSEMBLY",
+      "char_before": 30,
+      "char_after": 21,
+      "char_reduction": 9,
+      "tok_before": 6,
+      "tok_after": 4
+    },
+    {
+      "table_id": "204-414",
+      "old": "# of prisoners designed for",
+      "new": "PRISONERS DESIGNED",
+      "char_before": 27,
+      "char_after": 18,
+      "char_reduction": 9,
+      "tok_before": 5,
+      "tok_after": 2
+    },
+    {
+      "table_id": "204-255",
+      "old": "Number of electorates (2009)",
+      "new": "NO ELECTORATES 2009",
+      "char_before": 28,
+      "char_after": 19,
+      "char_reduction": 9,
+      "tok_before": 4,
+      "tok_after": 3
+    },
+    {
+      "table_id": "204-675",
+      "old": "Game of the Year",
+      "new": "GAME YR",
+      "char_before": 16,
+      "char_after": 7,
+      "char_reduction": 9,
+      "tok_before": 4,
+      "tok_after": 2
+    },
+    {
+      "table_id": "204-724",
+      "old": "Score in the final",
+      "new": "SCR FINAL",
+      "char_before": 18,
+      "char_after": 9,
+      "char_reduction": 9,
+      "tok_before": 4,
+      "tok_after": 2
+    },
+    {
+      "table_id": "203-312",
+      "old": "International caps",
+      "new": "INTL CAPS",
+      "char_before": 18,
+      "char_after": 9,
+      "char_reduction": 9,
+      "tok_before": 2,
+      "tok_after": 2
+    },
+    {
+      "table_id": "203-396",
+      "old": "International passengers",
+      "new": "INTL PASSENGERS",
+      "char_before": 24,
+      "char_after": 15,
+      "char_reduction": 9,
+      "tok_before": 2,
+      "tok_after": 2
+    },
+    {
+      "table_id": "204-650",
+      "old": "International caps",
+      "new": "INTL CAPS",
+      "char_before": 18,
+      "char_after": 9,
+      "char_reduction": 9,
+      "tok_before": 2,
+      "tok_after": 2
+    },
+    {
+      "table_id": "203-296",
+      "old": "GDP Growth, 2007-2011 (in %)",
+      "new": "GDP GROWTH 2007 2011",
+      "char_before": 28,
+      "char_after": 20,
+      "char_reduction": 8,
+      "tok_before": 5,
+      "tok_after": 4
+    },
+    {
+      "table_id": "204-226",
+      "old": "Coalition for the Citizen",
+      "new": "COALITION CITIZEN",
+      "char_before": 25,
+      "char_after": 17,
+      "char_reduction": 8,
+      "tok_before": 4,
+      "tok_after": 2
+    }
+  ]
+}

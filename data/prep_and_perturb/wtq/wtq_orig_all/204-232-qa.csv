@@ -1,0 +1,14 @@
+id,question,answer
+nt-824,total number of medals earned by the 8th place finishers,4
+nt-2047,which countries won the least amount of medals?,"['Peru', 'Paraguay']"
+nt-2253,which country scored the least medals?,"['Peru', 'Paraguay']"
+nt-3544,other nation to earn no bronze medals besides peru,Uruguay
+nt-4451,which other nation had the lowest in bronze,"['Uruguay', 'Peru']"
+nt-5936,was chile below or above the gold medal count for panama?,above
+nt-5940,nation to earn the most gold medals after colombia,Venezuela
+nt-9528,what was the difference between the gold medal count of brazil and argentina?,6
+nt-9935,what's the number of silver medals did chile win?,2
+nt-10000,nation to earn the same number of silver medals as uruguay,Peru
+nt-10832,which nation is before peru,Uruguay
+nt-11270,"which country has more medals, colombia or venezuela?",Venezuela
+nt-13052,how many gold medals did brazil win?,13

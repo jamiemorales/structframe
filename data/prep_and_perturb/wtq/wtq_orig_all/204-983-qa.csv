@@ -1,0 +1,11 @@
+id,question,answer
+nt-4566,what was the last year where tijuana was a venue?,2012
+nt-4761,"in list of venues, how many years was beijing above moscow (1st venue is above 2nd venue, etc)?",3
+nt-5929,name a year whose second venue was the same as 2011.,2012
+nt-7167,which year is previous to 2011,2010
+nt-7525,which is the only year that mexico is on a venue,2007
+nt-8353,"which year had more venues, 2007 or 2012?",2012
+nt-9855,"how long, in years, has the this world series been occurring?",7 years
+nt-9904,what years had the most venues?,"['2013', '2014']"
+nt-10072,which two venue has no nations from 2007-2012,"['5th Venue', '6th Venue']"
+nt-13237,in what year was the 3rd venue the same as 2011's 1st venue?,2012

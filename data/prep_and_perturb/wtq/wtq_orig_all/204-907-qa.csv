@@ -1,0 +1,11 @@
+id,question,answer
+nt-2113,"name all the lifts that are longer than 5,000 ft.","[""Molly's Express"", 'Magic Mile Express', 'Palmer Express', 'Jeff Flood Express (Still Creek Basin)']"
+nt-2513,how many lifts are of the detach quad type?,5
+nt-3063,which timberline lodge lift other than the magic mile express has a slope of 20% or greater?,Palmer Express
+nt-4032,"which lifts have a vertical rise of more than 1,000?","['Magic Mile Express', 'Palmer Express', 'Jeff Flood Express (Still Creek Basin)']"
+nt-5289,which lifts were not manufactured by poma?,"[""Molly's Express"", ""Stormin' Norman"", 'Palmer Express', 'Jeff Flood Express (Still Creek Basin)']"
+nt-7698,the capacity of a timberline lodge lift is at most how many rides per hour?,1800
+nt-9714,what lift has the least passenger capacity per hour?,Bruno
+nt-9773,how many lifts are detach quads?,5
+nt-9976,how many of timberline lodge's lifts were installed after 2000?,1
+nt-10408,how many lifts were installed after 1991?,5

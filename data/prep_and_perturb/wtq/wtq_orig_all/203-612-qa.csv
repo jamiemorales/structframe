@@ -1,0 +1,11 @@
+id,question,answer
+nt-2469,how many countries have earned over a hundred medals in total?,4
+nt-3325,does guam have a larger amount of bronze medals than palau?,yes
+nt-4397,what is the difference in medals for fiji and tonga?,110
+nt-5076,which country has the largest number of total medals?,New Caledonia
+nt-5197,which country has the most silver medals?,New Caledonia
+nt-7881,which countries have earned no more than one gold medal?,"['Vanuatu', 'Kiribati', 'Northern Mariana Islands', 'Guam', 'Solomon Islands', 'Niue', 'Tuvalu', 'Palau', 'American Samoa', 'Marshall Islands', 'Norfolk Island', 'Tokelau']"
+nt-10058,how many nations have at least 20 gold medals?,5
+nt-10825,which country had the top bronze metal count?,New Caledonia
+nt-12187,which country holds the top gold metals?,New Caledonia
+nt-13413,which nations have a larger amount of silvers won than golds?,Fiji

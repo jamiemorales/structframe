@@ -1,0 +1,11 @@
+id,question,answer
+nt-1507,which transmitters do not have an a.g. value containing the letter k?,"['Haltwhistle', 'Ireshopeburn', 'Staithes', 'Sunderland', 'Wall']"
+nt-2215,name the only relay with a bbcb over 55?,Ireshopeburn
+nt-3148,"which transmitter has a higher bbca, alston or haydon bridge?",Haydon Bridge
+nt-3973,how many transmitters have a kw value more then 0.1?,4
+nt-6906,which transmitter is previous to staithes,Shotleyfield
+nt-7615,which is the difference between kw for allenheads and seaham,0.057
+nt-8890,what is the number of columns in the table?,10
+nt-9063,what is the total number of transmitters listed in the table?,25
+nt-12087,tell me the transmitter directly above the one with a kw of 0.04 and a bbca of 22.,Seaham
+nt-13085,which is the next bbca with the number 26 and its transmitter,Kielder

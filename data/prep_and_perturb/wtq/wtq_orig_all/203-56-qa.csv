@@ -1,0 +1,11 @@
+id,question,answer
+nt-332,how many stars have a magnitude greater than zero?,14
+nt-1883,how many stars have a current magnitude of at least 1.0?,11
+nt-1939,how much farther (in ly) is epsilon canis majoris than zeta sagittarii?,26
+nt-7830,how many stars have a distance at maximum of 30 light years or higher?,9
+nt-8961,is capella's current magnitude more than vega's current magnitude?,Yes
+nt-9313,what is the difference in the nearest current distance and farthest current distance?,491.4
+nt-10860,how many stars do not have a current magnitude greater than zero?,5
+nt-11053,which star has the highest distance at maximum?,Canopus (fourth time)
+nt-12149,what is the only star with a distance at maximum of 80?,Beta Cygni
+nt-13956,what is the number of stars that have a maximum magnitude less than zero?,5

@@ -1,0 +1,8 @@
+id,question,answer
+nt-2642,what are the number of times bangalore is listed as the destination?,5
+nt-3602,what is the name of the last train on the list?,Bilaspur Express
+nt-3609,what is the name of the train listed before bangalore express?,Shatabdi Express
+nt-3858,"other than the saptagiri express, name a train that was destined for tirupati.",Tirupati Express
+nt-4553,tell me the number of trains headed for jolarpet junction.,1
+nt-7703,how many total trains were destined for new delhi?,2
+nt-7850,how many trains are going to trivandrum?,3

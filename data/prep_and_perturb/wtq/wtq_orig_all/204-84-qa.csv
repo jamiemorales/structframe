@@ -1,0 +1,10 @@
+id,question,answer
+nt-588,what is the tallest peak in the alps?,Mont Blanc
+nt-2628,how many peaks are taller than 2500 meters?,33
+nt-3955,"which peak is higher, mont blanc or monte rosa?",Mont Blanc
+nt-5491,how many peaks are listed in italy?,15
+nt-9839,which peaks are below 2500 meters in height?,"['Monte Baldo/Cima Valdritta', 'Cima Dodici', 'Chamechaude', 'Arcalod', 'Grigna Settentrionale', 'Monte Bondone', 'Col Nudo', 'Ellmauer Halt', 'Hochtor', 'Grimming', 'La Tournette', 'Zirbitzkogel']"
+nt-10129,"according to the list of alpine peaks by prominence, is pizzo di coca more/less than 2000 m?",less
+nt-11327,"how many peaks are taller than 4,500 m?",2
+nt-11465,"according to the list of alpine peaks by prominence, which is taller-mont blanc or wildspitze?",Mont Blanc
+nt-14035,what is the total number of peaks listed on the list of alpine peaks by prominence?,44

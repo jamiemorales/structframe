@@ -1,0 +1,14 @@
+2026-01-12 15:20:19 | INFO | Loaded allowlist with 1512 table_ids from wtq_tables_allowlist.txt
+2026-01-12 15:20:38 | INFO | Loaded allowlist with 1512 table_ids from wtq_tables_allowlist.txt
+2026-01-12 15:20:38 | INFO | Found 1593 table/QA pairs
+2026-01-12 15:20:39 | INFO | Scanned 200/1593 pairs; eligible so far: 427
+2026-01-12 15:20:41 | INFO | Scanned 400/1593 pairs; eligible so far: 1165
+2026-01-12 15:20:43 | INFO | Scanned 600/1593 pairs; eligible so far: 1907
+2026-01-12 15:20:44 | INFO | Scanned 800/1593 pairs; eligible so far: 2603
+2026-01-12 15:20:45 | INFO | Scanned 1000/1593 pairs; eligible so far: 3425
+2026-01-12 15:20:46 | INFO | Scanned 1200/1593 pairs; eligible so far: 4142
+2026-01-12 15:20:47 | INFO | Scanned 1400/1593 pairs; eligible so far: 4991
+2026-01-12 15:20:48 | INFO | Eligible pool size: 5768
+2026-01-12 15:20:48 | INFO | Wrote questions: wtq_clean_1k.questions.jsonl (1000)
+2026-01-12 15:20:48 | INFO | Wrote tables:    wtq_clean_1k.tables.jsonl (708)
+2026-01-12 15:20:48 | INFO | Wrote stats:     wtq_clean_1k.stats.json

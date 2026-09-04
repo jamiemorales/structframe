@@ -1,0 +1,10 @@
+id,question,answer
+nt-1301,"if a man has a phone on qb's network, how many different mobile prefixes could his phone have?",4
+nt-2584,there are no landline prefixes for what 4 companies?,"['Mobitel', 'Excell', 'Metfone', 'qb']"
+nt-4545,what is the difference in the number of mobile prefixes between the company with the most and the company with the least?,11
+nt-4797,how many consecutive companies had no notes listed?,4
+nt-6673,what is the first mobile prefix for sotelco ltd.,031
+nt-10002,how many mobile prefixes are assigned for mobitel?,12
+nt-10385,how many mobile prefixes did the smart company have?,11
+nt-11617,"whic network is the only one also known as ""cellcard""?",Mobitel
+nt-12098,which network comes after cootel in alphabetical order?,Excell

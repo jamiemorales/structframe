@@ -1,0 +1,4 @@
+id,question,answer
+nt-1866,"other than audio, what type of payload types are there?",video
+nt-2471,the rtp/avp audio and video payload types include an audio type called qcelp and its frame size is how many ms?,20
+nt-10597,what is the average number of channels?,1

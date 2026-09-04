@@ -1,0 +1,11 @@
+id,question,answer
+nt-2226,number of goals scored in los angeles,6
+nt-6368,how many games played where the combined score of both teams is at least 3?,3
+nt-6656,number of games in los angeles,4
+nt-7467,"in the games against haiti, was the game won with more than 1 point or more than 3 points?",more than 1 point
+nt-7855,what is the total number of games played in february 2000?,4
+nt-9960,how many points did the team score against panama and colombia combined?,5
+nt-10668,where was the last venue before the opponent colombia?,"Qualcomm Stadium, San Diego, United States"
+nt-10858,what venue was the latest match played at?,"Bridgetown, Barbados"
+nt-11957,he scored at least how many points on haiti,3
+nt-12694,"how many consecutive games were played on october 10, 1999?",2

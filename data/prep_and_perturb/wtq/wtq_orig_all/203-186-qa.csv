@@ -1,0 +1,9 @@
+id,question,answer
+nt-833,which painter has a higher mark for drawing jacopo bassano or otho venius?,Otho Venius
+nt-1647,what is the total number of painters who scored 12 in composition?,4
+nt-3078,how many artist scored zero marks in color?,1
+nt-4669,how many artists scored 0 for expression?,5
+nt-11127,how many painters received a mark of 14 for color?,3
+nt-12680,how many painters received a color mark below 10?,21
+nt-12700,name one of the painters that was last in rank for color.,Pietro Testa
+nt-13030,which artists scored at least 16 for composition?,"['Charles Le Brun', 'Guercino', 'Raphael', 'Rubens']"

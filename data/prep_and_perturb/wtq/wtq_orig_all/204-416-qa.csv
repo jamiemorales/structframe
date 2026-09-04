@@ -1,0 +1,15 @@
+id,question,answer
+nt-479,what is the difference in frequency between the at90s1200 and the at90s2313?,2
+nt-864,how many chips have a flash size of at least 3k?,4
+nt-1079,what chip has the lowest flash size?,AT90S1200
+nt-1461,how many consecutive 10mhz frequency chips are there?,3
+nt-1571,which chip has the least sram?,AT90S1200
+nt-7737,which chip has the fewest amount of eeprom?,AT90S1200
+nt-7980,which two chips have the most flash size?,"['AT90S8515', 'AT90S/LS8535']"
+nt-9120,how many microcontrollers have 128 eeprom?,3
+nt-9174,what microcontroller has the same flash size as at90s4414,AT90S/LS4434
+nt-9548,"which chip has the larger flash size, at90s/ls4434 or at90s8515?",AT90S8515
+nt-9704,which chip has the highest frequency?,AT90S1200
+nt-12535,what is the flash size difference in the at90s8515 chip and the at90s4414?,4k
+nt-12982,how many chips total are there?,8
+nt-14060,what number of microcontrollers have only 64 eeprom?,1

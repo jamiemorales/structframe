@@ -1,0 +1,11 @@
+id,question,answer
+nt-31,how many beta versions were released before the first full release?,9
+nt-1303,the download at the top of the chart,evolt
+nt-2188,"which 16-bit cello version was released before june 10, 1993?",0.1
+nt-2477,which versions of cello have the same development cycle as 0.1?,"['0.2', '0.3', '0.4', '0.5', '0.6', '0.8', '0.9']"
+nt-3440,how may total versions of cello where there?,13
+nt-3870,the total number of developmental cycles in beta,8
+nt-4444,the version 2 spots after 0.8,0.9
+nt-6618,what is the last version of the 16-bit cello to be released in the beta cycle?,0.9
+nt-9522,the date previous to june 14th 1993,9 June 1993
+nt-12868,what version was the only alpha release?,2.0

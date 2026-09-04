@@ -1,0 +1,11 @@
+id,question,answer
+nt-1338,what is the last code listed?,UT
+nt-2141,which headquarter has the same district name but has a density of 202?,Almora
+nt-2863,how many total districts are there in this area?,13
+nt-7351,tell me a district that only has a density of 51.,Chamoli
+nt-8440,what is the total amount of districts listed?,13
+nt-10060,if a person was headquartered in almora what would be his/her district?,Almora
+nt-10198,tell me the number of districts with an area over 5000.,4
+nt-11725,which code is above cl,BA
+nt-12026,"which has a larger population, dehradun or nainital?",Dehradun
+nt-12817,what is the next most populous district after haridwar?,Dehradun

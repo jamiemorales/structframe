@@ -1,0 +1,9 @@
+id,question,answer
+nt-75,how many places list no zip code in either the lower or upper zip code?,18
+nt-1792,what letter is common to each place name?,Y
+nt-2639,how many places have no zip code listed?,18
+nt-5033,how many places have an upper zip code listed?,0
+nt-8564,yosemite national park shares the same zip code with how many counties?,3
+nt-11221,what place is listed last?,Yurok Indian Reservation
+nt-12740,how many places have a larger amount that 1 county?,6
+nt-13165,which place has the highest number of counties?,Yosemite National Park

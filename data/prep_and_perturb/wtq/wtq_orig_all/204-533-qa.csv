@@ -1,0 +1,8 @@
+id,question,answer
+nt-178,which province is the top consumer of wine?,Yukon
+nt-1368,how many litres do individuals in yukon consume in spirits per year?,12.7
+nt-5793,"who drank more beer, quebec or northwest territories?",Quebec
+nt-10568,tell me province that drank more than 15 liters of wine.,"['Yukon', 'Quebec']"
+nt-11721,which province consumes the least amount of spirits?,Quebec
+nt-12467,"quebuec had a beer consumption of 93.9, what was their spirit consumption?",4.1
+nt-13639,what are the number of territories that have a wine consumption above 10.0?,5

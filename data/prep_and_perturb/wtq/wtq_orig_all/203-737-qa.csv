@@ -1,0 +1,14 @@
+id,question,answer
+nt-586,which employer has the largest number of employees?,Medline
+nt-1288,what is the difference between the number of employees at mundelein elementary school district 75 and fremon school district 79?,74
+nt-1505,how many employees does mundelein high school have?,211
+nt-3583,which employer has the most employees?,Medline
+nt-5016,is the number of employees for the village of mundelein more than the mundelien elementary school district 75?,No
+nt-7495,which employer had the least number of employees?,Washburn Guitars
+nt-10349,how many employees does the first three employers have combined?,"1,972"
+nt-11956,how many employees did the last listed employer have?,180
+nt-12551,how many employers have at least 300 employees?,3
+nt-12556,which employers had at most 375 employees?,Amcor
+nt-12979,how many employers have under 300 employees?,5
+nt-13717,which employers have at least 300 employees?,"['Medline', 'Mundelein Park District', 'Amcor']"
+nt-13732,how many employers listed have less than 250 employees?,4

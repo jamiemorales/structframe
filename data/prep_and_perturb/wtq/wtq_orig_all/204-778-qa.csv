@@ -1,0 +1,13 @@
+id,question,answer
+nt-3101,"how many counties are smaller than 10,000 km2?",3
+nt-3143,which county has the most area?,Tana River
+nt-4201,which county has the largest population?,Kilifi
+nt-4244,how many counties have larger areas than kilifi?,2
+nt-4843,which is the top county in terms of area?,Tana River
+nt-5049,did mombasa or tana river have a larger population in 2009?,Mombasa
+nt-6195,"how many counties have a population greater than 500,000?",3
+nt-6199,name all the counties with an area larger than kilifi.,"['Tana River', 'Taita-Taveta']"
+nt-8557,"which county is the only one to have an area less than 1,000 square kilometers?",Mombasa
+nt-11710,what was the total population of all 6 counties combined in 2009?,"3,325,307"
+nt-13017,what is the total population of all the counties combined?,"3,325,307"
+nt-13109,how many people live in kilifi?,"1,109,735"

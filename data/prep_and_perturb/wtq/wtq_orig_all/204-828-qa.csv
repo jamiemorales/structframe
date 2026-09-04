@@ -1,0 +1,13 @@
+id,question,answer
+nt-560,what is the next whitworth size (in) below 1/8?,5/32
+nt-837,what core diameter (in) comes after 0.0930?,0.1162
+nt-1360,does any whitworth size have the same core diameter as the number drill 26?,3/16
+nt-3289,how many more threads per inch does the 1/16th whitworth size have over the 1/8th whitworth size?,20
+nt-3682,what is the top amount of threads per inch?,60
+nt-8009,how many threads per inch does a 9/16 have?,12
+nt-8207,what is the total of the first two core diameters?,0.1083
+nt-8590,what is the core diameter of the first 1/8 whitworth size (in)?,0.0930
+nt-10162,which whitworth size is the only one with 5 threads per inch?,1 3/4
+nt-10411,which whitworth size has the same number of threads per inch as 3/16?,7/32
+nt-12301,what is the core diameter of the last whitworth thread size?,2.180
+nt-12461,what is the least core diameter (in)?,0.0411

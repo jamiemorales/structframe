@@ -1,0 +1,12 @@
+id,question,answer
+nt-948,what is the exit beofre virginia avenue?,Limestone Road north
+nt-2301,what are the total number of destinations in woodmont?,3
+nt-2685,what is the total number of destinations for the hancock location?,4
+nt-4184,which round had the most miles?,Hancock
+nt-4231,which ramps are not signed?,"['US 522 south - Berkeley Springs, WV', 'Limestone Road north', 'Virginia Avenue to US 522 north']"
+nt-7962,"how many miles is the us 522 south - berkeley springs, wv location?",3.52
+nt-10010,what is the next destination after limestone road north?,Virginia Avenue to US 522 north
+nt-10070,what destination is after the national pike?,Woodmont Road south
+nt-11515,which location has the most destinations?,Hancock
+nt-12374,"what is the first destination after berkeley springs, wv?",Limestone Road north
+nt-13287,"what note is before ""former md 453""?",US 40 Scenic is county-maintained but signed

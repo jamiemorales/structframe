@@ -1,0 +1,9 @@
+id,question,answer
+nt-154,what are the only species with 99% sequence identity?,"['Pan troglodytes', 'Nomascus leucogenys']"
+nt-1144,how many years has it been since the cow has diverged from human?,94.4
+nt-2190,name the species that has the longest years since divergence from human.,Albugo laibachii
+nt-2902,which species has the most years since divergence from human?,Albugo laibachii
+nt-3589,what is the length of each species listed?,"['1572 aa', '1602 aa', '1591 aa', '1593 aa', '1570 aa', '1522 aa', '1592 aa', '1592 aa', '1572 aa', '1574 aa', '1590 aa', '1577 aa', '1608 aa', '1471 aa', '1538 aa', '1640 aa', '1359 aa', '1867 aa', '1584 aa', '1591 aa']"
+nt-4076,whats the percentage of difference between the frog and zebra fish?,4%
+nt-9727,how long has it been since the zebra finch diverged from humans?,301.7
+nt-13104,which species have at least 87% sequence identity?,"['Pan troglodytes', 'Nomascus leucogenys', 'Mus musculus', 'Bos Taurus', 'Sorex araneus', 'Monodelphis domestica', 'Gallus gallus', 'Meleagris gallopavo', 'Taeniopygia guttata']"

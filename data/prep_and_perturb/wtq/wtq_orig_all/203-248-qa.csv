@@ -1,0 +1,8 @@
+id,question,answer
+nt-1970,list each code not associated to a year.,"['CH1', 'CH2', 'LL1', 'LL2']"
+nt-9000,number of codes containing a 2?,28
+nt-10725,how many different codes were used from 1953 to 1958?,6
+nt-12636,what was the only year to use the code ch?,1930
+nt-12654,other than 1927 what year did the code start with a?,"['1955', '1981']"
+nt-13870,is the e code less than 1950?,yes
+nt-13888,what was the lowest year stamped?,1927

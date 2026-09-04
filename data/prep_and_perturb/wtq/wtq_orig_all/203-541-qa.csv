@@ -1,0 +1,9 @@
+id,question,answer
+nt-1065,how many events were at the 1980 winter olympics?,38
+nt-3000,which games featured the least amount of events?,1932 Winter Olympics
+nt-4486,what dates did the 1984 summer olympics take place?,20 July - 18 August
+nt-7718,which events had less than fifty nations participating?,"['1904 Summer Olympics', '1932 Winter Olympics', '1932 Summer Olympics', '1960 Winter Olympics', '1980 Winter Olympics']"
+nt-8446,which events had at least one hundred events held?,"['1932 Summer Olympics', '1984 Summer Olympics', '1996 Summer Olympics']"
+nt-10958,which olympics had the most participants?,1984 Summer Olympics
+nt-12309,what games featured the fewest participating nations?,1904 Summer Olympics
+nt-13213,what was the number of nations that participated in the 1996 summer olympics?,197

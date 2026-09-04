@@ -1,0 +1,80 @@
+{
+  "questions_total": 1000,
+  "questions_evaluated_with_mapping": 1000,
+  "questions_gold_row_moved": 922,
+  "pct_gold_row_moved": 0.922,
+  "tables_missing_full_mapping": 0,
+  "examples": [
+    {
+      "question_id": "200-14::nt-5035::9::1::0b253987d2e6f7fc",
+      "table_id": "200-14",
+      "gold_row_before": 9,
+      "gold_row_after": 8,
+      "gold_col": 1
+    },
+    {
+      "question_id": "200-3::nt-8599::8::2::b1d421bb4d055799",
+      "table_id": "200-3",
+      "gold_row_before": 8,
+      "gold_row_after": 1,
+      "gold_col": 2
+    },
+    {
+      "question_id": "200-33::nt-7088::0::0::1affe03b914594c3",
+      "table_id": "200-33",
+      "gold_row_before": 0,
+      "gold_row_after": 3,
+      "gold_col": 0
+    },
+    {
+      "question_id": "200-4::nt-12169::0::0::f44a3aefdf36cd6d",
+      "table_id": "200-4",
+      "gold_row_before": 0,
+      "gold_row_after": 4,
+      "gold_col": 0
+    },
+    {
+      "question_id": "200-44::nt-3507::0::1::8fb317fb3f819eb1",
+      "table_id": "200-44",
+      "gold_row_before": 0,
+      "gold_row_after": 3,
+      "gold_col": 1
+    },
+    {
+      "question_id": "200-47::nt-10866::2::0::6865ee83a56a9581",
+      "table_id": "200-47",
+      "gold_row_before": 2,
+      "gold_row_after": 7,
+      "gold_col": 0
+    },
+    {
+      "question_id": "201-14::nt-4660::1::0::903d828db13319ce",
+      "table_id": "201-14",
+      "gold_row_before": 1,
+      "gold_row_after": 5,
+      "gold_col": 0
+    },
+    {
+      "question_id": "201-17::nt-11690::5::1::897a4fcc0a2d5f81",
+      "table_id": "201-17",
+      "gold_row_before": 5,
+      "gold_row_after": 6,
+      "gold_col": 1
+    },
+    {
+      "question_id": "201-2::nt-12190::1::0::fc0aba33ca978815",
+      "table_id": "201-2",
+      "gold_row_before": 1,
+      "gold_row_after": 23,
+      "gold_col": 0
+    },
+    {
+      "question_id": "201-21::nt-641::17::1::c90ef44bcc4b7f04",
+      "table_id": "201-21",
+      "gold_row_before": 17,
+      "gold_row_after": 4,
+      "gold_col": 1
+    }
+  ],
+  "note": "Requires row audit created with --emit_full_mapping (or mapping_max_rows large enough)."
+}

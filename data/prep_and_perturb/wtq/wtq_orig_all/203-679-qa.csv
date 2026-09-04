@@ -1,0 +1,10 @@
+id,question,answer
+nt-2306,how many parts had a release date in 2003?,3
+nt-2353,how many parts where first released to the public in 2003?,3
+nt-2545,which part was published latest?,Part 12
+nt-2862,how many parts were published in 2005?,3
+nt-3118,what is number of parts that received their latest amendment before 2010?,3
+nt-9885,which year had the least amount of parts published?,2008
+nt-11532,which parts have not been amended since it's creation?,"['Part 2', 'Part 10', 'Part 11']"
+nt-11686,how many parts were published in 2002?,5
+nt-12862,what is the only part to be first released in 2008?,ISO/IEC 15938-12

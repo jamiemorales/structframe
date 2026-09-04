@@ -1,0 +1,14 @@
+id,question,answer
+nt-291,how many number were in service in 1910?,8
+nt-1468,can you find the top entered service?,9-1-1909
+nt-1775,what is the last number on the list?,597
+nt-5078,what was the first entered service date in the table?,9-1-1909
+nt-5507,which number was in service the least amount of time?,589
+nt-5994,which locomotive was withdrawn from service in the same year as 445?,589
+nt-6824,what is the number of the only locomotive to be withdrawn from service before the year 1945?,442
+nt-6866,what year was number 445 and 446 entered into service?,1910
+nt-7442,what was the most reason given in the notes column?,"Converted to 4-cylinder simple, 12-1949"
+nt-8571,what is the total number of different builders in the table?,1
+nt-8891,which numbers were not withdrawn from service in 1957?,"['442', '445', '446', '589']"
+nt-10910,how many locomotives were still in service after the year 1950?,14
+nt-14004,how many of these locomotives were eventually converted to 4-cylinder simple engines?,12

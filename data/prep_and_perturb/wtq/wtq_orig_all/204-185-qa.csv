@@ -1,0 +1,9 @@
+id,question,answer
+nt-877,there is at least how many locations?,7
+nt-938,which project location has the lowest outupt?,North County Complex
+nt-3075,what is the next town after riverside?,Brentwood
+nt-5387,what was the only town with two project locations?,Hauppauge
+nt-6763,what was the number of arrays of the riverhead county center project location?,31
+nt-9185,how many arrays are not in hauppauge?,152
+nt-10987,what is the only location with an output of 1?,Brentwood LIRR Parking Lot
+nt-13423,"which project location has a higher number of arrays, north county or deer park?",Deer Park LIRR Parking Lot

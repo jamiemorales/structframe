@@ -1,0 +1,11 @@
+id,question,answer
+nt-543,list each of the groups that had more than 5 caucusing members.,"['Socialist Group', 'RPR Group', 'UDF Group']"
+nt-1181,what is the total amount of members in the socialist group not including caucusing members?,242
+nt-2724,which group had over 130 members but only 6 caucusing members?,RPR Group
+nt-3336,what group had the greatest amount of members?,Socialist Group
+nt-4240,how many groups had more than 100 members?,3
+nt-6480,which group had the most members?,Socialist Group
+nt-8835,what group has under 40 members but at least 2 caucusing?,Communist Group
+nt-10278,what group has the same number of caucusing members as rpr group?,UDF Group
+nt-10410,how many groups have above 100 members?,3
+nt-11262,what is the total number of members between all of the groups?,555

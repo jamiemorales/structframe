@@ -1,0 +1,10 @@
+id,question,answer
+nt-407,who is ranked before delhi?,Mumbai
+nt-722,what city is listed at the top of the table as having the highest population?,Mumbai
+nt-820,"who has a 2011 population less than 224,000?","['Bulandshahr', 'Thanjavur']"
+nt-851,thanjavur has a population in 2001 of only how many?,"215,725"
+nt-5024,which is the last city for population in the year 2001?,Begusarai
+nt-5134,"list each of the cities who have more than 1,000,000 in population from the state/territory of punjab.","['Ludhiana', 'Amritsar']"
+nt-6880,what is the total population for the 2011 year in the city of patna?,"1,683,200"
+nt-8254,name a city not listed in the top 10?,Bhopal
+nt-14030,"pune or surat had a 2001 population on 2,538,473?",Pune

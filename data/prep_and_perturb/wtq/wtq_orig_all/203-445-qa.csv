@@ -1,0 +1,11 @@
+id,question,answer
+nt-352,what is each interval name with a size (cents) greater than 500?,"['perfect fifth', 'septendecimal tritone', 'septimal tritone', 'tridecimal tritone', '11th harmonic', '(15:11) augmented fourth']"
+nt-966,which interval has the most justs?,perfect fifth
+nt-4188,how many intervals had more than 30 steps?,6
+nt-6980,what is the highest just (cents) for an interval with a size (cents) less than 500?,470.78
+nt-9223,what other tone has the same size as the diatonic semitone?,septimal diatonic semitone
+nt-9382,"which has a larger size in steps, a tridecimal major third or a tridecimal neutral third?",tridecimal major third
+nt-9803,"what is the difference in size (cents) for tridecimal major third and whole tone, minor tone?",266.67
+nt-9889,name the interval with its size greater than 40 steps.,perfect fifth
+nt-12519,what is the only interval with a size in cents of 150?,lesser undecimal neutral second
+nt-13443,how many intervals have a step size that is less than ten steps?,14

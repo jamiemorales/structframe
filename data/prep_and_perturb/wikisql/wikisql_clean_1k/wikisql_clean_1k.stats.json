@@ -1,0 +1,212 @@
+{
+  "num_questions": 1000,
+  "num_tables": 972,
+  "questions_per_table": {
+    "mean": 1.02880658436214,
+    "median": 1.0,
+    "min": 1,
+    "max": 3,
+    "pct_tables_with_1_question": 0.9722222222222222,
+    "top5_questions_per_table": [
+      3,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "conditions_per_question": {
+    "mean": 1.288,
+    "median": 1.0,
+    "min": 1,
+    "max": 4
+  },
+  "selected_column_index": {
+    "mean": 2.794,
+    "median": 3.0,
+    "min": 0,
+    "max": 13
+  },
+  "table_shape": {
+    "rows": {
+      "mean": 17.169,
+      "median": 11.0,
+      "min": 5,
+      "max": 417
+    },
+    "cols": {
+      "mean": 6.299,
+      "median": 6.0,
+      "min": 5,
+      "max": 17
+    }
+  },
+  "example_tables": [
+    {
+      "table_id": "2-11545282-21",
+      "num_rows": 19,
+      "num_cols": 5,
+      "num_questions_in_sample": 3,
+      "header": [
+        "Player",
+        "Nationality",
+        "Position",
+        "Years for Jazz",
+        "School/Club Team"
+      ],
+      "rows_preview": [
+        [
+          "Andre Wakefield",
+          "United States",
+          "Guard",
+          "1979-80",
+          "Loyola"
+        ],
+        [
+          "Neal Walk",
+          "United States",
+          "Center",
+          "1974-75",
+          "Florida"
+        ],
+        [
+          "Andy Walker",
+          "United States",
+          "Guard",
+          "1976-77",
+          "Niagara"
+        ]
+      ]
+    },
+    {
+      "table_id": "1-30120761-1",
+      "num_rows": 417,
+      "num_cols": 5,
+      "num_questions_in_sample": 1,
+      "header": [
+        "Townland",
+        "Area( acres )",
+        "Barony",
+        "Civil parish",
+        "Poor law union"
+      ],
+      "rows_preview": [
+        [
+          "Adrivale",
+          460,
+          "Muskerry West",
+          "Drishane",
+          "Millstreet"
+        ],
+        [
+          "Aghacunna",
+          406,
+          "Muskerry West",
+          "Kilnamartery",
+          "Macroom"
+        ],
+        [
+          "Annahala East",
+          266,
+          "Muskerry West",
+          "Macloneigh",
+          "Macroom"
+        ]
+      ]
+    },
+    {
+      "table_id": "2-1762887-1",
+      "num_rows": 101,
+      "num_cols": 17,
+      "num_questions_in_sample": 1,
+      "header": [
+        "Rank",
+        "County",
+        "State",
+        "Land area (km²)",
+        "Land area (mi²)",
+        "April 1, 2010 census",
+        "April 1, 2010 density (/km²)",
+        "April 1, 2010 density (/mi²)",
+        "July 1, 2010 official estimate",
+        "July 1, 2010 density (/km²)",
+        "July 1, 2010 density (/mi²)",
+        "July 1, 2011 official estimate",
+        "July 1, 2011 density (/km²)",
+        "July 1, 2011 density (/mi²)",
+        "Mid-2010 to mid-2011 change (Absolute)",
+        "Mid-2010 to mid-2011 change (%)",
+        "County seat or courthouse"
+      ],
+      "rows_preview": [
+        [
+          "1",
+          "Los Angeles County",
+          "California",
+          "10,509.87",
+          "4,057.88",
+          "9,818,605",
+          "934",
+          "2,420",
+          "9,826,773",
+          "935",
+          "2,422",
+          "9,889,056",
+          "941",
+          "2,437",
+          "62,283",
+          "0.63",
+          "Los Angeles"
+        ],
+        [
+          "2",
+          "Cook County",
+          "Illinois",
+          "2,448.38",
+          "945.33",
+          "5,194,675",
+          "2,122",
+          "5,495",
+          "5,199,971",
+          "2,124",
+          "5,501",
+          "5,217,080",
+          "2,131",
+          "5,519",
+          "17,109",
+          "0.33",
+          "Chicago"
+        ],
+        [
+          "3",
+          "Harris County",
+          "Texas",
+          "4,411.99",
+          "1,703.48",
+          "4,092,459",
+          "928",
+          "2,402",
+          "4,109,362",
+          "931",
+          "2,412",
+          "4,180,894",
+          "948",
+          "2,454",
+          "71,532",
+          "1.74",
+          "Houston"
+        ]
+      ]
+    }
+  ],
+  "source_examples_path": "../data/wikisql/train.jsonl",
+  "source_tables_path": "../data/wikisql/train.tables.jsonl",
+  "seed": 42,
+  "target_n": 1000,
+  "constraints": [
+    "sql.agg == 0",
+    "conds operator_index in {0:'=',1:'>',2:'<'} (exclude OP)",
+    "WHERE matches exactly 1 row",
+    "gold_answer is selected cell (row, sel_col)"
+  ]
+}

@@ -1,0 +1,660 @@
+{
+  "audit_path": "wikisql_hdr_L2.audit.jsonl",
+  "tables": 972,
+  "columns_total": 6136,
+  "columns_per_table": {
+    "mean": 6.31275720164609
+  },
+  "collisions": {
+    "tables_with_collisions": 343,
+    "pct_tables_with_collisions": 0.35288065843621397,
+    "collisions_total": 429,
+    "collisions_per_table_mean": 0.44135802469135804
+  },
+  "header_length_chars": {
+    "before": {
+      "mean": 8.817633637548893,
+      "median": 7.0,
+      "min": 1,
+      "max": 65
+    },
+    "after": {
+      "mean": 1.943122555410691,
+      "median": 1.0,
+      "min": 1,
+      "max": 12
+    },
+    "reduction": {
+      "mean": 6.874511082138201,
+      "median": 5.0,
+      "min": 0,
+      "max": 57
+    }
+  },
+  "header_length_tokens": {
+    "before": {
+      "mean": 1.523142112125163,
+      "median": 1.0,
+      "min": 1,
+      "max": 11
+    },
+    "after": {
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1,
+      "max": 1
+    },
+    "reduction": {
+      "mean": 0.5231421121251629,
+      "median": 0.0,
+      "min": 0,
+      "max": 10
+    }
+  },
+  "top_outputs": [
+    [
+      "D",
+      368
+    ],
+    [
+      "C",
+      346
+    ],
+    [
+      "S",
+      345
+    ],
+    [
+      "R",
+      310
+    ],
+    [
+      "T",
+      259
+    ],
+    [
+      "P",
+      228
+    ],
+    [
+      "L",
+      160
+    ],
+    [
+      "O",
+      152
+    ],
+    [
+      "N",
+      142
+    ],
+    [
+      "A",
+      133
+    ],
+    [
+      "Y",
+      109
+    ],
+    [
+      "V",
+      109
+    ],
+    [
+      "P_2",
+      99
+    ],
+    [
+      "E",
+      97
+    ],
+    [
+      "G",
+      89
+    ],
+    [
+      "W",
+      88
+    ],
+    [
+      "F",
+      68
+    ],
+    [
+      "HT",
+      59
+    ],
+    [
+      "M",
+      56
+    ],
+    [
+      "H",
+      55
+    ],
+    [
+      "AT",
+      53
+    ],
+    [
+      "R_2",
+      50
+    ],
+    [
+      "S_2",
+      48
+    ],
+    [
+      "I",
+      38
+    ],
+    [
+      "HTS",
+      34
+    ],
+    [
+      "ATS",
+      34
+    ],
+    [
+      "PAR",
+      31
+    ],
+    [
+      "C_2",
+      30
+    ],
+    [
+      "DIRECTED",
+      30
+    ],
+    [
+      "WRITTEN",
+      30
+    ],
+    [
+      "LA",
+      30
+    ],
+    [
+      "PC",
+      30
+    ],
+    [
+      "B",
+      29
+    ],
+    [
+      "HP",
+      29
+    ],
+    [
+      "OAD",
+      28
+    ],
+    [
+      "HA",
+      26
+    ],
+    [
+      "HR",
+      25
+    ],
+    [
+      "N_2",
+      20
+    ],
+    [
+      "OF",
+      20
+    ],
+    [
+      "CS",
+      18
+    ],
+    [
+      "NS",
+      17
+    ],
+    [
+      "PP",
+      17
+    ],
+    [
+      "R_3",
+      17
+    ],
+    [
+      "TN",
+      17
+    ],
+    [
+      "FE",
+      17
+    ],
+    [
+      "SC",
+      17
+    ],
+    [
+      "D_2",
+      17
+    ],
+    [
+      "USVM",
+      16
+    ],
+    [
+      "WS",
+      16
+    ],
+    [
+      "T_2",
+      16
+    ]
+  ],
+  "top_inputs": [
+    [
+      "Date",
+      266
+    ],
+    [
+      "Score",
+      177
+    ],
+    [
+      "Year",
+      98
+    ],
+    [
+      "Record",
+      98
+    ],
+    [
+      "Result",
+      96
+    ],
+    [
+      "Opponent",
+      95
+    ],
+    [
+      "Player",
+      87
+    ],
+    [
+      "Name",
+      76
+    ],
+    [
+      "Venue",
+      76
+    ],
+    [
+      "Country",
+      68
+    ],
+    [
+      "Location",
+      63
+    ],
+    [
+      "Team",
+      60
+    ],
+    [
+      "Position",
+      56
+    ],
+    [
+      "Attendance",
+      56
+    ],
+    [
+      "Home team",
+      52
+    ],
+    [
+      "Away team",
+      50
+    ],
+    [
+      "Tournament",
+      50
+    ],
+    [
+      "Title",
+      48
+    ],
+    [
+      "Round",
+      45
+    ],
+    [
+      "Game",
+      42
+    ],
+    [
+      "Crowd",
+      37
+    ],
+    [
+      "Rank",
+      35
+    ],
+    [
+      "Home team score",
+      34
+    ],
+    [
+      "Away team score",
+      34
+    ],
+    [
+      "Points",
+      33
+    ],
+    [
+      "Place",
+      33
+    ],
+    [
+      "To par",
+      31
+    ],
+    [
+      "Directed by",
+      30
+    ],
+    [
+      "Written by",
+      30
+    ],
+    [
+      "Time",
+      30
+    ],
+    [
+      "Surface",
+      28
+    ],
+    [
+      "Original air date",
+      27
+    ],
+    [
+      "High points",
+      24
+    ],
+    [
+      "High rebounds",
+      24
+    ],
+    [
+      "Week",
+      24
+    ],
+    [
+      "District",
+      23
+    ],
+    [
+      "High assists",
+      23
+    ],
+    [
+      "Location Attendance",
+      23
+    ],
+    [
+      "Event",
+      23
+    ],
+    [
+      "Nationality",
+      22
+    ],
+    [
+      "Season",
+      22
+    ],
+    [
+      "Episode",
+      22
+    ],
+    [
+      "Competition",
+      21
+    ],
+    [
+      "Party",
+      21
+    ],
+    [
+      "City",
+      21
+    ],
+    [
+      "Outcome",
+      21
+    ],
+    [
+      "College",
+      20
+    ],
+    [
+      "Club",
+      20
+    ],
+    [
+      "Home",
+      20
+    ],
+    [
+      "Type",
+      19
+    ]
+  ],
+  "examples_largest_reductions": [
+    {
+      "table_id": "1-10402018-1",
+      "old": "Australia & New Zealand (Sydney - first run, Melbourne, Auckland)",
+      "new": "ANZSFRMA",
+      "char_before": 65,
+      "char_after": 8,
+      "char_reduction": 57,
+      "tok_before": 10,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-10528691-4",
+      "old": "Print resolution (DPI) Resolution is given in dots per inch (DPI)",
+      "new": "PRDRIGDPID",
+      "char_before": 65,
+      "char_after": 10,
+      "char_reduction": 55,
+      "tok_before": 11,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-1889619-5",
+      "old": "Total footage remaining from missing episodes (mm:ss)",
+      "new": "TFRMEMS",
+      "char_before": 53,
+      "char_after": 7,
+      "char_reduction": 46,
+      "tok_before": 7,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-186462-1",
+      "old": "International Alphabet of Sanskrit Transliteration",
+      "new": "IAST",
+      "char_before": 50,
+      "char_after": 4,
+      "char_reduction": 46,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-161591-2",
+      "old": "Profit attributable to equity holders (S$m)",
+      "new": "PAEHS",
+      "char_before": 43,
+      "char_after": 5,
+      "char_reduction": 38,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-11916083-1",
+      "old": "Issue Price (BU)[ clarification needed ]",
+      "new": "IPBCN",
+      "char_before": 40,
+      "char_after": 5,
+      "char_reduction": 35,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-140976-1",
+      "old": "Planned decommission (as announced in 2009)",
+      "new": "PDAA2009",
+      "char_before": 43,
+      "char_after": 8,
+      "char_reduction": 35,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-13555999-1",
+      "old": "University students and Adults (18yrs+)",
+      "new": "USA1",
+      "char_before": 39,
+      "char_after": 4,
+      "char_reduction": 35,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-1889619-5",
+      "old": "Missing episodes with recovered footage",
+      "new": "MERF",
+      "char_before": 39,
+      "char_after": 4,
+      "char_reduction": 35,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-15314901-1",
+      "old": "Coordinate velocity v dx/dt in units of c",
+      "new": "CVVDDUC",
+      "char_before": 41,
+      "char_after": 7,
+      "char_reduction": 34,
+      "tok_before": 8,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-26313243-1",
+      "old": "Income inequality 1992-2010 (latest available)",
+      "new": "II19922010LA",
+      "char_before": 46,
+      "char_after": 12,
+      "char_reduction": 34,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-15978776-3",
+      "old": "Number of Wards/ Branches in Arkansas",
+      "new": "NWBA",
+      "char_before": 37,
+      "char_after": 4,
+      "char_reduction": 33,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-29033869-3",
+      "old": "Score (Collingwoods score is in bold)",
+      "new": "SCSIB",
+      "char_before": 37,
+      "char_after": 5,
+      "char_reduction": 32,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-11916083-1",
+      "old": "Mintage (BU)[ clarification needed ]",
+      "new": "MBCN",
+      "char_before": 36,
+      "char_after": 4,
+      "char_reduction": 32,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-1825751-2",
+      "old": "Binibining Pilipinas-International",
+      "new": "BPI",
+      "char_before": 34,
+      "char_after": 3,
+      "char_reduction": 31,
+      "tok_before": 2,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-15314901-1",
+      "old": "Proper velocity w dx/dτ in units of c",
+      "new": "PVWDDUC",
+      "char_before": 37,
+      "char_after": 7,
+      "char_reduction": 30,
+      "tok_before": 8,
+      "tok_after": 1
+    },
+    {
+      "table_id": "2-16176416-3",
+      "old": "difference between White and Black",
+      "new": "DBWB",
+      "char_before": 34,
+      "char_after": 4,
+      "char_reduction": 30,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-14752049-6",
+      "old": "International tourist arrivals (2012)",
+      "new": "ITA2012",
+      "char_before": 37,
+      "char_after": 7,
+      "char_reduction": 30,
+      "tok_before": 4,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-14752049-6",
+      "old": "International tourist arrivals (2011)",
+      "new": "ITA2011",
+      "char_before": 37,
+      "char_after": 7,
+      "char_reduction": 30,
+      "tok_before": 4,
+      "tok_after": 1
+    },
+    {
+      "table_id": "1-26493520-3",
+      "old": "Episode number (Production number)",
+      "new": "ENPN",
+      "char_before": 34,
+      "char_after": 4,
+      "char_reduction": 30,
+      "tok_before": 4,
+      "tok_after": 1
+    }
+  ]
+}

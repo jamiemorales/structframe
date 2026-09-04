@@ -1,0 +1,660 @@
+{
+  "audit_path": "wtq_hdr_L2.audit.jsonl",
+  "tables": 708,
+  "columns_total": 4470,
+  "columns_per_table": {
+    "mean": 6.313559322033898
+  },
+  "collisions": {
+    "tables_with_collisions": 288,
+    "pct_tables_with_collisions": 0.4067796610169492,
+    "collisions_total": 408,
+    "collisions_per_table_mean": 0.576271186440678
+  },
+  "header_length_chars": {
+    "before": {
+      "mean": 8.282997762863534,
+      "median": 6.0,
+      "min": 0,
+      "max": 53
+    },
+    "after": {
+      "mean": 1.7525727069351231,
+      "median": 1.0,
+      "min": 0,
+      "max": 13
+    },
+    "reduction": {
+      "mean": 6.530425055928411,
+      "median": 5.0,
+      "min": -2,
+      "max": 46
+    }
+  },
+  "header_length_tokens": {
+    "before": {
+      "mean": 1.3986577181208053,
+      "median": 1.0,
+      "min": 0,
+      "max": 10
+    },
+    "after": {
+      "mean": 0.9944071588366891,
+      "median": 1.0,
+      "min": 0,
+      "max": 1
+    },
+    "reduction": {
+      "mean": 0.40425055928411635,
+      "median": 0.0,
+      "min": 0,
+      "max": 9
+    }
+  },
+  "top_outputs": [
+    [
+      "N",
+      288
+    ],
+    [
+      "T",
+      249
+    ],
+    [
+      "R",
+      244
+    ],
+    [
+      "P",
+      217
+    ],
+    [
+      "S",
+      214
+    ],
+    [
+      "D",
+      213
+    ],
+    [
+      "C",
+      210
+    ],
+    [
+      "L",
+      143
+    ],
+    [
+      "A",
+      117
+    ],
+    [
+      "Y",
+      113
+    ],
+    [
+      "O",
+      95
+    ],
+    [
+      "G",
+      86
+    ],
+    [
+      "W",
+      82
+    ],
+    [
+      "P_2",
+      71
+    ],
+    [
+      "B",
+      69
+    ],
+    [
+      "N_2",
+      61
+    ],
+    [
+      "V",
+      61
+    ],
+    [
+      "E",
+      57
+    ],
+    [
+      "M",
+      57
+    ],
+    [
+      "F",
+      55
+    ],
+    [
+      "#",
+      48
+    ],
+    [
+      "R_2",
+      37
+    ],
+    [
+      "C_2",
+      36
+    ],
+    [
+      "H",
+      35
+    ],
+    [
+      "S_2",
+      31
+    ],
+    [
+      "",
+      25
+    ],
+    [
+      "N_3",
+      23
+    ],
+    [
+      "I",
+      22
+    ],
+    [
+      "T_2",
+      21
+    ],
+    [
+      "AK",
+      17
+    ],
+    [
+      "TR",
+      15
+    ],
+    [
+      "TO",
+      15
+    ],
+    [
+      "GS",
+      14
+    ],
+    [
+      "D_2",
+      14
+    ],
+    [
+      "J",
+      13
+    ],
+    [
+      "PP",
+      13
+    ],
+    [
+      "AT",
+      13
+    ],
+    [
+      "CD",
+      11
+    ],
+    [
+      "P_3",
+      11
+    ],
+    [
+      "HT",
+      11
+    ],
+    [
+      "FROM",
+      10
+    ],
+    [
+      "NT",
+      9
+    ],
+    [
+      "CT",
+      9
+    ],
+    [
+      "PS",
+      9
+    ],
+    [
+      "AS",
+      9
+    ],
+    [
+      "LO",
+      8
+    ],
+    [
+      "ET",
+      8
+    ],
+    [
+      "FT",
+      8
+    ],
+    [
+      "TN",
+      8
+    ],
+    [
+      "K",
+      7
+    ]
+  ],
+  "top_inputs": [
+    [
+      "Date",
+      115
+    ],
+    [
+      "Year",
+      109
+    ],
+    [
+      "Name",
+      106
+    ],
+    [
+      "Rank",
+      104
+    ],
+    [
+      "Notes",
+      103
+    ],
+    [
+      "Total",
+      60
+    ],
+    [
+      "Position",
+      53
+    ],
+    [
+      "Location",
+      52
+    ],
+    [
+      "Result",
+      51
+    ],
+    [
+      "Score",
+      50
+    ],
+    [
+      "Opponent",
+      49
+    ],
+    [
+      "#",
+      48
+    ],
+    [
+      "Nation",
+      45
+    ],
+    [
+      "Team",
+      43
+    ],
+    [
+      "Time",
+      43
+    ],
+    [
+      "Gold",
+      39
+    ],
+    [
+      "Silver",
+      39
+    ],
+    [
+      "Bronze",
+      39
+    ],
+    [
+      "Attendance",
+      37
+    ],
+    [
+      "Venue",
+      37
+    ],
+    [
+      "Points",
+      36
+    ],
+    [
+      "Player",
+      36
+    ],
+    [
+      "Nationality",
+      35
+    ],
+    [
+      "Title",
+      33
+    ],
+    [
+      "Competition",
+      29
+    ],
+    [
+      "Country",
+      28
+    ],
+    [
+      "Record",
+      26
+    ],
+    [
+      "",
+      25
+    ],
+    [
+      "Place",
+      25
+    ],
+    [
+      "No.",
+      24
+    ],
+    [
+      "Driver",
+      23
+    ],
+    [
+      "Laps",
+      22
+    ],
+    [
+      "Week",
+      22
+    ],
+    [
+      "Type",
+      22
+    ],
+    [
+      "Season",
+      20
+    ],
+    [
+      "Pos",
+      19
+    ],
+    [
+      "Winner",
+      18
+    ],
+    [
+      "No",
+      18
+    ],
+    [
+      "Athlete",
+      16
+    ],
+    [
+      "Party",
+      16
+    ],
+    [
+      "Population",
+      15
+    ],
+    [
+      "Event",
+      15
+    ],
+    [
+      "Grid",
+      15
+    ],
+    [
+      "Round",
+      15
+    ],
+    [
+      "Votes",
+      15
+    ],
+    [
+      "Number",
+      15
+    ],
+    [
+      "Time/Retired",
+      14
+    ],
+    [
+      "Role",
+      13
+    ],
+    [
+      "Pos.",
+      13
+    ],
+    [
+      "Division",
+      13
+    ]
+  ],
+  "examples_largest_reductions": [
+    {
+      "table_id": "202-32",
+      "old": "Cast (Nabucco, Abigaille, Zaccaria, Ismaele, Fenena)",
+      "new": "CNAZIF",
+      "char_before": 52,
+      "char_after": 6,
+      "char_reduction": 46,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-112",
+      "old": "Percentage of lead shot in 30-inch circle at 40 yards",
+      "new": "PLS30ICA40Y",
+      "char_before": 53,
+      "char_after": 11,
+      "char_reduction": 42,
+      "tok_before": 10,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-467",
+      "old": "Numer of Jamaicans granted British citizenship",
+      "new": "NJGBC",
+      "char_before": 46,
+      "char_after": 5,
+      "char_reduction": 41,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-54",
+      "old": "% Direct and indirect employment in tourism 2005",
+      "new": "DIET2005",
+      "char_before": 48,
+      "char_after": 8,
+      "char_reduction": 40,
+      "tok_before": 8,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-54",
+      "old": "Revenues as % exports of goods and services 2003",
+      "new": "RAEGS2003",
+      "char_before": 48,
+      "char_after": 9,
+      "char_reduction": 39,
+      "tok_before": 9,
+      "tok_after": 1
+    },
+    {
+      "table_id": "204-646",
+      "old": "Coordinates (links to map & photo sources)",
+      "new": "CLMPS",
+      "char_before": 42,
+      "char_after": 5,
+      "char_reduction": 37,
+      "tok_before": 7,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-112",
+      "old": "Identification (Stars) (Spanish shotguns)",
+      "new": "ISSS",
+      "char_before": 41,
+      "char_after": 4,
+      "char_reduction": 37,
+      "tok_before": 4,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-54",
+      "old": "Average receipt per visitor 2009 (USD/turista)",
+      "new": "ARPV2009UT",
+      "char_before": 46,
+      "char_after": 10,
+      "char_reduction": 36,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-54",
+      "old": "Tourist arrivals per 1000 inhab (estimated) 2007",
+      "new": "TAP1000IE2007",
+      "char_before": 48,
+      "char_after": 13,
+      "char_reduction": 35,
+      "tok_before": 7,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-54",
+      "old": "Internl. tourism receipts. 2010 (USD (x1000)",
+      "new": "ITR2010UX",
+      "char_before": 44,
+      "char_after": 9,
+      "char_reduction": 35,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-851",
+      "old": "Date of successor's formal installation",
+      "new": "DSFI",
+      "char_before": 39,
+      "char_after": 4,
+      "char_reduction": 35,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-54",
+      "old": "World ranking Tourism Competitiv. TTCI 2011",
+      "new": "WRTCT2011",
+      "char_before": 43,
+      "char_after": 9,
+      "char_reduction": 34,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "204-341",
+      "old": "Location (districts and/or provinces)",
+      "new": "LDOP",
+      "char_before": 37,
+      "char_after": 4,
+      "char_reduction": 33,
+      "tok_before": 4,
+      "tok_after": 1
+    },
+    {
+      "table_id": "204-756",
+      "old": "Interceptions Returned for Touchdown",
+      "new": "IRT",
+      "char_before": 36,
+      "char_after": 3,
+      "char_reduction": 33,
+      "tok_before": 4,
+      "tok_after": 1
+    },
+    {
+      "table_id": "204-957",
+      "old": "Interceptions Returned for Touchdown",
+      "new": "IRT",
+      "char_before": 36,
+      "char_after": 3,
+      "char_reduction": 33,
+      "tok_before": 4,
+      "tok_after": 1
+    },
+    {
+      "table_id": "202-32",
+      "old": "Conductor, Opera House and Orchestra",
+      "new": "COHO",
+      "char_before": 36,
+      "char_after": 4,
+      "char_reduction": 32,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "203-288",
+      "old": "Contestants in order of elimination",
+      "new": "COE",
+      "char_before": 35,
+      "char_after": 3,
+      "char_reduction": 32,
+      "tok_before": 5,
+      "tok_after": 1
+    },
+    {
+      "table_id": "204-696",
+      "old": "First/Early Appearance Story/Stories",
+      "new": "FEASS",
+      "char_before": 36,
+      "char_after": 5,
+      "char_reduction": 31,
+      "tok_before": 3,
+      "tok_after": 1
+    },
+    {
+      "table_id": "204-859",
+      "old": "Seniors (Trood Award & Rodda Medal)",
+      "new": "STARM",
+      "char_before": 35,
+      "char_after": 5,
+      "char_reduction": 30,
+      "tok_before": 6,
+      "tok_after": 1
+    },
+    {
+      "table_id": "202-31",
+      "old": "Peak chart positions US Heatseekers",
+      "new": "PCPUH",
+      "char_before": 35,
+      "char_after": 5,
+      "char_reduction": 30,
+      "tok_before": 5,
+      "tok_after": 1
+    }
+  ]
+}

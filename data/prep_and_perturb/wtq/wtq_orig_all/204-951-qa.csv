@@ -1,0 +1,8 @@
+id,question,answer
+nt-4067,"how many candidates received at least 100,000 votes?",4
+nt-5392,"how many candidates received less than 5,000 votes?",3
+nt-6209,how many candidates received over 10% of the vote?,4
+nt-6722,what was the difference in votes between mccain and romney?,96829
+nt-8307,how many votes did alan keyes receive?,"4,060"
+nt-10126,how many candidates got more than 5% of the votes?,4
+nt-10921,"who received more votes, duncan hunter or alan keyes?",Alan Keyes

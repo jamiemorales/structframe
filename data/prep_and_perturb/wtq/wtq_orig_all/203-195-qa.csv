@@ -1,0 +1,9 @@
+id,question,answer
+nt-6172,"gshp, ground at 10degrees is next to low output temp or high output temp?",Low output temperature
+nt-7169,how many pumps temperature was 75 degrees celsuis?,5
+nt-8351,how many pump types have no typical use listed?,6
+nt-8668,what is the average variation when using ground source heat pump water at 0degrees.,3.5
+nt-9929,which pump had the top cop variation at 35 degrees celsius?,"Theoretical Carnot cycle limit, source 10 °C"
+nt-11769,the theoretical lorentzen cycle has the same cop variation at 45 degrees celsius as what other pump at 35 degrees celsius?,"Theoretical Carnot cycle limit, source 0 °C"
+nt-11909,how many pump types have an entry listed for 85 °c (e.g. radiator and dhw)?,5
+nt-12633,what number of pump types have a 35 °c (e.g. heated screed floor) greater than 5.0?,5
