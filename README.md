@@ -138,9 +138,19 @@ A WTQ question, from `data/prep_and_perturb/wtq/wtq_clean_1k/wtq_clean_1k.questi
 }
 ```
 
+## License
+
+The code in this repository is released under the MIT License. See `LICENSE`.
+
+The datasets keep their original licenses:
+- **WikiSQL** (Zhong et al., 2017) is released under the BSD 3-Clause License by Salesforce: https://github.com/salesforce/WikiSQL
+- **WikiTableQuestions** (Pasupat and Liang, 2015) is released under CC BY-SA 4.0: https://ppasupat.github.io/WikiTableQuestions/
+
+The WTQ files in `data/`, including the perturbed versions, are shared under CC BY-SA 4.0.
+
 ## Citation
 
-If you use this code or data, please cite:
+If you use this work, please cite:
 
 ```bibtex
 @inproceedings{morales2026structframe,
