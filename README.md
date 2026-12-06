@@ -24,7 +24,7 @@ The shortest path from cloning the repository to reproducing the results.
 ### 1. Clone the repository
 
 ```bash
-git clone <anonymized>
+git clone https://github.com/jamiemorales/structframe.git
 cd structframe
 ```
 
@@ -135,5 +135,21 @@ A WTQ question, from `data/prep_and_perturb/wtq/wtq_clean_1k/wtq_clean_1k.questi
   "question": "who as the first rmc club president of the 20th century?",
   "gold_cell": [3, 8],
   "gold_answer": "Robert Cartwright"
+}
+```
+
+## Citation
+
+If you use this code or data, please cite:
+
+```bibtex
+@inproceedings{morales2026structframe,
+  title     = {A Study in Structures: Evaluating Large Language Models Against the Perturbed Tabular Web},
+  author    = {Morales, Jamie and Hu, Qinmin Vivian},
+  booktitle = {2026 IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT)},
+  pages     = {624--629},
+  year      = {2026},
+  publisher = {IEEE},
+  doi       = {10.1109/WI-IAT71278.2026.00116}
 }
 ```
